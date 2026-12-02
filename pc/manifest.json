@@ -1,0 +1,4034 @@
+{
+ "cards": {
+  "3_1": {
+   "title": "•2-1B (Too-Onebee)",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Hoth-Light/hires/21btooonebee.png",
+   "sha256": "4fcf3cc7b1c39993e9edcddeec670c424c01420e3158d96a973a44baed41c4bd",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "Hoth-Light"
+  },
+  "6_1": {
+   "title": "•8D8",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/JabbasPalace-Light/hires/8d8.png",
+   "sha256": "337fcfee784bccbb1a0dab01a84f306bbe516c00741e6fb045c42771844b624e",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "JabbasPalace-Light"
+  },
+  "11_29": {
+   "title": "•A Jedi's Resilience",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Tatooine-Light/hires/ajedisresilience.png",
+   "sha256": "ff6d42aefec9d46386fb5444f807655a6e2f8970cfb1e0eb17431cd6eaef6900",
+   "size": [
+    549,
+    369
+   ],
+   "folder": "Tatooine-Light"
+  },
+  "13_3": {
+   "title": "•A Tragedy Has Occurred",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ReflectionsIII-Light/hires/atragedyhasoccurred.png",
+   "sha256": "a2d1a4864acfbcc221d0ce752fc0c67a131a0028c506fafcb19c1643fe0b7b2f",
+   "size": [
+    549,
+    368
+   ],
+   "folder": "ReflectionsIII-Light"
+  },
+  "1_42": {
+   "title": "•A Tremor In The Force",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/atremorintheforce.png",
+   "sha256": "1a9bef48189b2cfa5f2a219142ab09291bbffa880522043b7f86e59a8fae7fe7",
+   "size": [
+    557,
+    367
+   ],
+   "folder": "Premiere-Light"
+  },
+  "5_15": {
+   "title": "Access Denied",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/CloudCity-Light/hires/accessdenied.png",
+   "sha256": "afee4f1bc0693f08a52a4d6b317f3b680b46d370f27f7d22864902161968e6b4",
+   "size": [
+    557,
+    367
+   ],
+   "folder": "CloudCity-Light"
+  },
+  "5_16": {
+   "title": "•Advantage",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/CloudCity-Light/hires/advantage.png",
+   "sha256": "cbcf89c69d8cf6ce6a6a5087c9c38a237ea921de96c4e35f80e7d1d8391f9ab5",
+   "size": [
+    557,
+    367
+   ],
+   "folder": "CloudCity-Light"
+  },
+  "1_43": {
+   "title": "•Affect Mind",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/affectmind.png",
+   "sha256": "07cf457ddaf9d8595155f03d3fefefebd07f90bb8632989197a46d667531819c",
+   "size": [
+    557,
+    367
+   ],
+   "folder": "Premiere-Light"
+  },
+  "112_1": {
+   "title": "Agents In The Court / No Love For The Empire",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/JabbasPalaceSealedDeck-Light/hires/agentsinthecourt.png",
+   "sha256": "2ba6e3e2016d12975b4269f517ed6911f970b33e9038be7836bc036afac31b87",
+   "size": [
+    555,
+    431
+   ],
+   "folder": "JabbasPalaceSealedDeck-Light"
+  },
+  "2_44": {
+   "title": "Alternatives To Fighting",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Light/hires/alternativestofighting.png",
+   "sha256": "20277247746670722d9a9c3c5ca2bb476386f76feaff98e59baa3f5720dd3e43",
+   "size": [
+    557,
+    369
+   ],
+   "folder": "ANewHope-Light"
+  },
+  "3_71": {
+   "title": "•Anakin's Lightsaber",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Hoth-Light/hires/anakinslightsaber.png",
+   "sha256": "a417810000c51d3d4e493012ed930fe162ee020de9424382a75d66868953c90d",
+   "size": [
+    557,
+    367
+   ],
+   "folder": "Hoth-Light"
+  },
+  "106_1": {
+   "title": "•Arleil Schous",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/OfficialTournamentSealedDeck-Light/hires/arleilschous.png",
+   "sha256": "d91e9fc3096a35e6fa2554d726bdce2434c9dbe60e3a8f041d1b8f6ceb59c51d",
+   "size": [
+    557,
+    375
+   ],
+   "folder": "OfficialTournamentSealedDeck-Light"
+  },
+  "5_32": {
+   "title": "Armed And Dangerous",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/CloudCity-Light/hires/armedanddangerous.png",
+   "sha256": "e2a72e863e00d45a5776913bbec3d0352238fd1aa7803327130f8bc6db337b25",
+   "size": [
+    557,
+    369
+   ],
+   "folder": "CloudCity-Light"
+  },
+  "6_3": {
+   "title": "•Artoo",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/JabbasPalace-Light/hires/artoo.png",
+   "sha256": "8be02f0512f6a679a46094571dc347a39d3cc2a7442da172cb8896dc48d41e54",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "JabbasPalace-Light"
+  },
+  "4_17": {
+   "title": "<>Asteroid Sanctuary",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Dagobah-Light/hires/asteroidsanctuary.png",
+   "sha256": "ce42ef1be5e4cfbf92d21d29e870615414a33cf478fc9a2792c65f745e0c95a9",
+   "size": [
+    557,
+    366
+   ],
+   "folder": "Dagobah-Light"
+  },
+  "4_19": {
+   "title": "•At Peace",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Dagobah-Light/hires/atpeace.png",
+   "sha256": "a81e927a583d07babba51445924e0cca5ec801a96520fe3e1089cfade4dba22b",
+   "size": [
+    557,
+    367
+   ],
+   "folder": "Dagobah-Light"
+  },
+  "3_72": {
+   "title": "Atgar Laser Cannon",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Hoth-Light/hires/atgarlasercannon.png",
+   "sha256": "2829c1ebcb23fcbf2ea4e1cd9f288cd82805d274a28b3236ba078910f5a8ea7a",
+   "size": [
+    557,
+    367
+   ],
+   "folder": "Hoth-Light"
+  },
+  "3_32": {
+   "title": "•Bacta Tank",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Hoth-Light/hires/bactatank.png",
+   "sha256": "5301df134bfd9a0a0986d9849343076147837dc0c0a8776c21145db4ff01f796",
+   "size": [
+    557,
+    367
+   ],
+   "folder": "Hoth-Light"
+  },
+  "7_4": {
+   "title": "•Ben Kenobi",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/SpecialEdition-Light/hires/benkenobi.png",
+   "sha256": "ecd6b405f56a944f414587ae9de57c831c55d84f235f88df98390b28e85385a2",
+   "size": [
+    559,
+    375
+   ],
+   "folder": "SpecialEdition-Light"
+  },
+  "1_2": {
+   "title": "•Beru Lars",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/berulars.png",
+   "sha256": "c0abfead9dd3548f3165623aa4b569cbf58648d6013a6793a29af8d79664018e",
+   "size": [
+    557,
+    375
+   ],
+   "folder": "Premiere-Light"
+  },
+  "1_72": {
+   "title": "•Beru Stew",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/berustew.png",
+   "sha256": "b6d0915d7f909303635164abfad1ecba58eb67aad0c40e96871ec8200e830224",
+   "size": [
+    557,
+    369
+   ],
+   "folder": "Premiere-Light"
+  },
+  "1_3": {
+   "title": "•Biggs Darklighter",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/biggsdarklighter.png",
+   "sha256": "05098685706e0970bc680064dfe8ab5109cc53ffd67e997a4ee4e306a53ee1e1",
+   "size": [
+    559,
+    375
+   ],
+   "folder": "Premiere-Light"
+  },
+  "2_45": {
+   "title": "Blast The Door, Kid!",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Light/hires/blastthedoorkid.png",
+   "sha256": "6c4cb88f9d45016c92b84fd0938ea4d6d79d3c06545e1cdb0d0a39efa352ecae",
+   "size": [
+    557,
+    369
+   ],
+   "folder": "ANewHope-Light"
+  },
+  "1_152": {
+   "title": "Blaster",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/blaster.png",
+   "sha256": "14f00562f71166c3788b259fe667a28519699014eaebd7ef7ee989e3c7462728",
+   "size": [
+    559,
+    367
+   ],
+   "folder": "Premiere-Light"
+  },
+  "5_35": {
+   "title": "•Blaster Proficiency",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/CloudCity-Light/hires/blasterproficiency.png",
+   "sha256": "22074ee3b0d142d5d68c71932d85f236eb945aec9dfa2d19f406297c642f1c5e",
+   "size": [
+    557,
+    369
+   ],
+   "folder": "CloudCity-Light"
+  },
+  "1_153": {
+   "title": "Blaster Rifle",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/blasterrifle.png",
+   "sha256": "dd80b7647d39e6b6d1252dad3b78e71a3e7b8bdb509d19316c0bf84d8f4e5a3f",
+   "size": [
+    557,
+    367
+   ],
+   "folder": "Premiere-Light"
+  },
+  "4_3": {
+   "title": "Bog-wing",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Dagobah-Light/hires/bogwing.png",
+   "sha256": "c5e16e5b564e1e40ac19b884ba50c7aa122b4e4ac994412c440b4df2c25c73e6",
+   "size": [
+    559,
+    339
+   ],
+   "folder": "Dagobah-Light"
+  },
+  "14_63": {
+   "title": "Booma",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/TheedPalace-Light/hires/booma.png",
+   "sha256": "0de9873c61016770c80389290cb5f8b39089d8d7f12994bd73856c8f3f555baf",
+   "size": [
+    549,
+    371
+   ],
+   "folder": "TheedPalace-Light"
+  },
+  "1_4": {
+   "title": "•BoShek",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/boshek.png",
+   "sha256": "0010eaf62686b92962642903cec5b14e146f656e2b560d495091fc2eb54aed6e",
+   "size": [
+    557,
+    375
+   ],
+   "folder": "Premiere-Light"
+  },
+  "7_110": {
+   "title": "•Bothawui",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/SpecialEdition-Light/hires/bothawui.png",
+   "sha256": "871860fa3201cce5c23c11044872da6042297fb4353d47268abfc926b6f3106d",
+   "size": [],
+   "folder": "SpecialEdition-Light"
+  },
+  "2_77": {
+   "title": "Bowcaster",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Light/hires/bowcaster.png",
+   "sha256": "d968c13fcaa963a4d208cb70508c07422ee29fe1f6ce2f27f73dca5c4a997999",
+   "size": [
+    557,
+    367
+   ],
+   "folder": "ANewHope-Light"
+  },
+  "5_1": {
+   "title": "•Captain Han Solo",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/CloudCity-Light/hires/captainhansolo.png",
+   "sha256": "62302f9ebe43b20bc2f647c57d38f6dc786d4d5d0af0ce91137954377e0d8ac5",
+   "size": [
+    559,
+    375
+   ],
+   "folder": "CloudCity-Light"
+  },
+  "2_3": {
+   "title": "•Chewbacca",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Light/hires/chewbacca.png",
+   "sha256": "5100e998899eeaf034fcf870f3952eda01fc514be1a7bb72ccd888b41b9f9fa1",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "ANewHope-Light"
+  },
+  "5_20": {
+   "title": "•Civil Disorder",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/CloudCity-Light/hires/civildisorder.png",
+   "sha256": "c9651cc95183298e70c3d300ab1fbd0ab409544785c85da84c2e72b43fcaead3",
+   "size": [
+    557,
+    367
+   ],
+   "folder": "CloudCity-Light"
+  },
+  "2_60": {
+   "title": "•Clak'dor VII",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Light/hires/clakdorvii.png",
+   "sha256": "0319cf71180087b979b7a6822beaaec3b564a451ae69e68e609d4a752a143da0",
+   "size": [],
+   "folder": "ANewHope-Light"
+  },
+  "5_89": {
+   "title": "Cloud City Blaster",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/CloudCity-Light/hires/cloudcityblaster.png",
+   "sha256": "5a8508e6adb4284ba31e54a247789fa537e7773a1c814675a52acd1ef2508050",
+   "size": [
+    557,
+    367
+   ],
+   "folder": "CloudCity-Light"
+  },
+  "5_79": {
+   "title": "•Cloud City: Chasm Walkway",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/CloudCity-Light/hires/cloudcitychasmwalkway.png",
+   "sha256": "a03c9995b5066d4703bf1ccef84eac946a573a12b7720f70aaf260a5db5bfda1",
+   "size": [
+    834,
+    344
+   ],
+   "folder": "CloudCity-Light"
+  },
+  "1_74": {
+   "title": "Collision!",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/collision.png",
+   "sha256": "9b9c63e6420e31585335905ce552e3302fb92753f095fa18e9ef301ee7677bcc",
+   "size": [
+    557,
+    369
+   ],
+   "folder": "Premiere-Light"
+  },
+  "13_11": {
+   "title": "•Colo Claw Fish",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ReflectionsIII-Light/hires/coloclawfish.png",
+   "sha256": "bdb559b35ab64144dea1b8fa95f7b27cfb140ef8fe3dc648cf5a2651a9251d77",
+   "size": [
+    549,
+    369
+   ],
+   "folder": "ReflectionsIII-Light"
+  },
+  "1_75": {
+   "title": "Combined Attack",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/combinedattack.png",
+   "sha256": "8e45f2e0f4c73144638c354d279b2959197c9a9a1eb833fe0266df7de8f0bdc5",
+   "size": [
+    557,
+    369
+   ],
+   "folder": "Premiere-Light"
+  },
+  "3_3": {
+   "title": "•Commander Luke Skywalker",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Hoth-Light/hires/commanderlukeskywalker.png",
+   "sha256": "bcf1fb24c9976070579ec0980d27d957381584601c7173b23f02a50817d4b52c",
+   "size": [
+    559,
+    375
+   ],
+   "folder": "Hoth-Light"
+  },
+  "2_5": {
+   "title": "•Commander Vanden Willard",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Light/hires/commandervandenwillard.png",
+   "sha256": "96244c881dc1b7c19ec3a3c99a7b6a7ef02e4747eda6d1e8672f3dd97890b6c8",
+   "size": [
+    559,
+    375
+   ],
+   "folder": "ANewHope-Light"
+  },
+  "7_12": {
+   "title": "•Commander Wedge Antilles",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/SpecialEdition-Light/hires/commanderwedgeantilles.png",
+   "sha256": "12b76e0eafde4edd462d8aaa8ed31cdac77973060c1ad3e774bd24748233d5ee",
+   "size": [
+    559,
+    375
+   ],
+   "folder": "SpecialEdition-Light"
+  },
+  "2_31": {
+   "title": "•Commence Recharging",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Light/hires/commencerecharging.png",
+   "sha256": "042dcc8a993cc872a6a4b36c1dc011793450cd3177efe58be2354e7661c3c0b7",
+   "size": [
+    557,
+    367
+   ],
+   "folder": "ANewHope-Light"
+  },
+  "3_73": {
+   "title": "Concussion Grenade",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Hoth-Light/hires/concussiongrenade.png",
+   "sha256": "b229d9ff28dec94ec92f2c08e1dd75fd9fd422ae93fba985dc7f9874c9fe1672",
+   "size": [
+    557,
+    367
+   ],
+   "folder": "Hoth-Light"
+  },
+  "2_61": {
+   "title": "•Corellia",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Light/hires/corellia.png",
+   "sha256": "1c7771329af46b6e6736a20b463a886a7edeec7ab92f43ef05c6eef54d7a9158",
+   "size": [],
+   "folder": "ANewHope-Light"
+  },
+  "8_6": {
+   "title": "•Corporal Janse",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Endor-Light/hires/corporaljanse.png",
+   "sha256": "cce20a069c0093dfe302024cb5227dc7c4b34250a8cbf02f36c37000fc9fb9d5",
+   "size": [
+    559,
+    375
+   ],
+   "folder": "Endor-Light"
+  },
+  "1_45": {
+   "title": "•Crash Site Memorial",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/crashsitememorial.png",
+   "sha256": "391075899a0a489ea3873369576b5617ea6ff770c645d31c8d5ea4a0190f8e5f",
+   "size": [
+    557,
+    367
+   ],
+   "folder": "Premiere-Light"
+  },
+  "3_4": {
+   "title": "•Dack Ralter",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Hoth-Light/hires/dackralter.png",
+   "sha256": "2cf78c5600f32c0f2d6f5e4cd6ac09a131fd7e09cc18fc71c1315b9a3ecbe26a",
+   "size": [
+    559,
+    375
+   ],
+   "folder": "Hoth-Light"
+  },
+  "4_84": {
+   "title": "•Dagobah",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Dagobah-Light/hires/dagobah.png",
+   "sha256": "a06e7b1259cfb752927239297336900cabdf0807db27eb30fa9bb98d0705abb2",
+   "size": [],
+   "folder": "Dagobah-Light"
+  },
+  "8_8": {
+   "title": "•Daughter Of Skywalker",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Endor-Light/hires/daughterofskywalker.png",
+   "sha256": "6a9678dcc66c57dd63aa82c6f0f77f34edf06882c3f87df5c5c0e2fa4853be95",
+   "size": [
+    559,
+    375
+   ],
+   "folder": "Endor-Light"
+  },
+  "1_123": {
+   "title": "•Death Star: Detention Block Control Room",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/deathstardetentionblockcontrolroom.png",
+   "sha256": "76087a9391225db241aa57fd2d59306ae0f8a96b4d19c34ae6400d0313586a4a",
+   "size": [
+    834,
+    344
+   ],
+   "folder": "Premiere-Light"
+  },
+  "101_1": {
+   "title": "•Death Star: Level 6 Core Shaft Corridor",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/PremiereIntroductoryTwoPlayerGame-Light/hires/deathstarlevel6coreshaftcorridor.png",
+   "sha256": "13b18f0c361c32aeb49e59166c5d159cbd4a7c741e85895777cb323d1c1153fa",
+   "size": [
+    834,
+    344
+   ],
+   "folder": "PremiereIntroductoryTwoPlayerGame-Light"
+  },
+  "1_47": {
+   "title": "Demotion",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/demotion.png",
+   "sha256": "ad07ace1176195f93e025dcda137a8597404a09ef4784a067a5147dfc1015b54",
+   "size": [
+    557,
+    367
+   ],
+   "folder": "Premiere-Light"
+  },
+  "3_5": {
+   "title": "•Derek 'Hobbie' Klivian",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Hoth-Light/hires/derekhobbieklivian.png",
+   "sha256": "012974767ef66e658573eabdf3930dda1c873d32e4f0e5841453718df50d2740",
+   "size": [
+    559,
+    375
+   ],
+   "folder": "Hoth-Light"
+  },
+  "4_20": {
+   "title": "•Descent Into The Dark",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Dagobah-Light/hires/descentintothedark.png",
+   "sha256": "d507867a1d4f0570915df66832a4cb83cda33254f30dcd46af3b878a5b481e21",
+   "size": [
+    557,
+    367
+   ],
+   "folder": "Dagobah-Light"
+  },
+  "13_13": {
+   "title": "•Desperate Times",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ReflectionsIII-Light/hires/desperatetimes.png",
+   "sha256": "3e0a2eda55cf457e34066ed13c7a026d477986218185d7976cc34f801d6078be",
+   "size": [
+    549,
+    370
+   ],
+   "folder": "ReflectionsIII-Light"
+  },
+  "6_10": {
+   "title": "Devaronian",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/JabbasPalace-Light/hires/devaronian.png",
+   "sha256": "e63a5f663dcefadfd38e614355c5eec06c5e969068fbd7f8b23d525c4211ca89",
+   "size": [
+    557,
+    375
+   ],
+   "folder": "JabbasPalace-Light"
+  },
+  "1_48": {
+   "title": "Disarmed",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/disarmed.png",
+   "sha256": "63a3b242aa4fb26ca5c187dffe0aa0217abe896d32e4bdaab45c1e5ed4b232e0",
+   "size": [
+    557,
+    367
+   ],
+   "folder": "Premiere-Light"
+  },
+  "4_21": {
+   "title": "•Do, Or Do Not",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Dagobah-Light/hires/doordonot.png",
+   "sha256": "77d31a756e654107950eae3f4a1d6a57bf05a8a8220644f7f76eb3edcbe748d2",
+   "size": [
+    557,
+    367
+   ],
+   "folder": "Dagobah-Light"
+  },
+  "5_45": {
+   "title": "•Dodge",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/CloudCity-Light/hires/dodge.png",
+   "sha256": "d0b65924010a568ca9b599976c0615c672994a9b0a66a967e8855832a89b236b",
+   "size": [
+    557,
+    369
+   ],
+   "folder": "CloudCity-Light"
+  },
+  "1_76": {
+   "title": "•Don't Get Cocky",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/dontgetcocky.png",
+   "sha256": "7f245404328e34ecb459dba446ff63cc10aad594e3403074e41c42375a653ebb",
+   "size": [
+    557,
+    369
+   ],
+   "folder": "Premiere-Light"
+  },
+  "2_48": {
+   "title": "Double Agent",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Light/hires/doubleagent.png",
+   "sha256": "1ab4d291117df228190033bf5b6158bba1e88b6a231502236d3d11d98325b8b0",
+   "size": [
+    557,
+    369
+   ],
+   "folder": "ANewHope-Light"
+  },
+  "7_15": {
+   "title": "•••Droid Merchant",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/SpecialEdition-Light/hires/droidmerchant.png",
+   "sha256": "51b2ad2830bc0e02feed88950ad0328302ff145b7e6267f9bcc83b6900b1b94c",
+   "size": [
+    557,
+    375
+   ],
+   "folder": "SpecialEdition-Light"
+  },
+  "1_78": {
+   "title": "Droid Shutdown",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/droidshutdown.png",
+   "sha256": "2f6000b3f7f0d9e2bbee3568193806d69f8436550776c7ad16e161fb07f31e3b",
+   "size": [
+    557,
+    369
+   ],
+   "folder": "Premiere-Light"
+  },
+  "3_74": {
+   "title": "Dual Laser Cannon",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Hoth-Light/hires/duallasercannon.png",
+   "sha256": "dea3b391722f55c55dcf7af19e47d60ea1c884074c233373ff7bcbe6b105c57a",
+   "size": [
+    557,
+    367
+   ],
+   "folder": "Hoth-Light"
+  },
+  "1_8": {
+   "title": "•Dutch",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/dutch.png",
+   "sha256": "fe8273e9162e14e171f04247a3f044ab3a2e8858ccee7168048b895d510e4985",
+   "size": [
+    559,
+    375
+   ],
+   "folder": "Premiere-Light"
+  },
+  "3_29": {
+   "title": "Echo Trooper Backpack",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Hoth-Light/hires/echotrooperbackpack.png",
+   "sha256": "5bd9f9a66e28c690b42d9faa3f42c37932a74468bfd66ee7a1bbf4a8afeedb45",
+   "size": [
+    559,
+    374
+   ],
+   "folder": "Hoth-Light"
+  },
+  "4_49": {
+   "title": "Effective Repairs",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Dagobah-Light/hires/effectiverepairs.png",
+   "sha256": "11f9728f0499943cdd6609a687d1c8e8f3dc5fcf5f58929a6077fea0fa8a6005",
+   "size": [
+    557,
+    369
+   ],
+   "folder": "Dagobah-Light"
+  },
+  "4_50": {
+   "title": "•Egregious Pilot Error",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Dagobah-Light/hires/egregiouspiloterror.png",
+   "sha256": "8d3b4e3dab90ecda1026a1eeb48c3d063c35ce21a1c828c319e7f13b0b203f3d",
+   "size": [
+    557,
+    369
+   ],
+   "folder": "Dagobah-Light"
+  },
+  "2_32": {
+   "title": "Eject! Eject!",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Light/hires/ejecteject.png",
+   "sha256": "860c326c9aff43ccd8357a0b0c6048a873341a5ecd9d2a0ea27ac083d52e390c",
+   "size": [
+    557,
+    367
+   ],
+   "folder": "ANewHope-Light"
+  },
+  "1_35": {
+   "title": "Electrobinoculars",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/electrobinoculars.png",
+   "sha256": "832f712599dd38527700901ed80fcfd2f738b626d9c269c47042f35c13a66d8f",
+   "size": [
+    559,
+    375
+   ],
+   "folder": "Premiere-Light"
+  },
+  "1_49": {
+   "title": "Ellorrs Madak",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/ellorrsmadak.png",
+   "sha256": "2f3eda35e327d97b6598d15e762c231524a64f5a1ad98777388737fcab1bcd7a",
+   "size": [
+    557,
+    367
+   ],
+   "folder": "Premiere-Light"
+  },
+  "6_12": {
+   "title": "Elom",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/JabbasPalace-Light/hires/elom.png",
+   "sha256": "6e6f8c9da7c4fe2405c6f19518ba8eb6c1fefbb54f47a57ce659b3eb9f54108d",
+   "size": [
+    557,
+    375
+   ],
+   "folder": "JabbasPalace-Light"
+  },
+  "8_10": {
+   "title": "Endor Scout Trooper",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Endor-Light/hires/endorscouttrooper.png",
+   "sha256": "fc2e3c1200c2dfb2cc26a994cde6d12c418c6555c5d78147d690cab59836cf6d",
+   "size": [
+    559,
+    375
+   ],
+   "folder": "Endor-Light"
+  },
+  "1_79": {
+   "title": "Escape Pod",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/escapepod.png",
+   "sha256": "d76379d8927a197109152050113ffd35e8d8a9abcdb0e3e43881085329b76485",
+   "size": [
+    557,
+    369
+   ],
+   "folder": "Premiere-Light"
+  },
+  "3_35": {
+   "title": "Evacuation Control",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Hoth-Light/hires/evacuationcontrol.png",
+   "sha256": "e4a3a18db1f642148fadcb8507a81de004d717f96c87f6f848451a734d93f1ea",
+   "size": [
+    557,
+    367
+   ],
+   "folder": "Hoth-Light"
+  },
+  "3_42": {
+   "title": "Fall Back!",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Hoth-Light/hires/fallback.png",
+   "sha256": "64b58479974d30a0a370720ed4e797bf2db4f1d583b31d5181c777e06e9acc65",
+   "size": [
+    559,
+    374
+   ],
+   "folder": "Hoth-Light"
+  },
+  "5_47": {
+   "title": "•Fall Of The Legend",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/CloudCity-Light/hires/fallofthelegend.png",
+   "sha256": "3bda429200bfe3440cbd326a5a57edf27864aadafc5985c79e61b6c42624fabf",
+   "size": [
+    557,
+    369
+   ],
+   "folder": "CloudCity-Light"
+  },
+  "6_66": {
+   "title": "•Fallen Portal",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/JabbasPalace-Light/hires/fallenportal.png",
+   "sha256": "0b023594181b7aa4ba0cc2aca240b1c1e9743158abf717de646dc5039207ae5a",
+   "size": [
+    557,
+    369
+   ],
+   "folder": "JabbasPalace-Light"
+  },
+  "2_25": {
+   "title": "Fire Extinguisher",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Light/hires/fireextinguisher.png",
+   "sha256": "347acce1624960f7be9bc59414bdb896463c5f63d444bfc4257b252a80ecb5c4",
+   "size": [
+    559,
+    375
+   ],
+   "folder": "ANewHope-Light"
+  },
+  "8_50": {
+   "title": "Firefight",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Endor-Light/hires/firefight.png",
+   "sha256": "8435b62d443c9c5d9fca2085a911ffab6056f1411a50e282d4743bf7c033981a",
+   "size": [
+    557,
+    369
+   ],
+   "folder": "Endor-Light"
+  },
+  "9_12": {
+   "title": "•First Officer Thaneespi",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/DeathStarII-Light/hires/firstofficerthaneespi.png",
+   "sha256": "2984b122b79f7345ba5b2361c2e11fadd260d1ce18c3778b833715a6fca555be",
+   "size": [
+    559,
+    375
+   ],
+   "folder": "DeathStarII-Light"
+  },
+  "102_1": {
+   "title": "•For Luck",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/JediPack-Light/hires/forluck.png",
+   "sha256": "0a185062855a456a968d9eea09adc4bdd54b5d354a4cd231fe3f4153c095b6a1",
+   "size": [
+    557,
+    367
+   ],
+   "folder": "JediPack-Light"
+  },
+  "1_81": {
+   "title": "•Full Throttle",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/fullthrottle.png",
+   "sha256": "0935eb79f32b767909cf1da14e39ecdea86b01dff66bc5c1feaa562044d7eca1",
+   "size": [
+    557,
+    369
+   ],
+   "folder": "Premiere-Light"
+  },
+  "1_36": {
+   "title": "Fusion Generator Supply Tanks",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/fusiongeneratorsupplytanks.png",
+   "sha256": "9cfed0ad2111984da84a1bb1fd0ceb0c32af1f89c70e0436fc099c25bf930d5f",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "Premiere-Light"
+  },
+  "3_9": {
+   "title": "FX-7 (Effex-Seven)",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Hoth-Light/hires/fx7effexseven.png",
+   "sha256": "f36c6254004952d60626942fd416e0e1449a1515228cc0645ff41bffcbbc99b6",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "Hoth-Light"
+  },
+  "5_48": {
+   "title": "•Gambler's Luck",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/CloudCity-Light/hires/gamblersluck.png",
+   "sha256": "2987c6dfe9ce67b52860c9667ab41fce29a9e5e703505152d28fa04359cc29d0",
+   "size": [
+    557,
+    369
+   ],
+   "folder": "CloudCity-Light"
+  },
+  "2_8": {
+   "title": "•Garouf Lafoe",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Light/hires/garouflafoe.png",
+   "sha256": "ec0ab13be11656406558c27a185e605b3fa0ea4a7e667f02c5643c4cb83cc36b",
+   "size": [
+    557,
+    375
+   ],
+   "folder": "ANewHope-Light"
+  },
+  "3_75": {
+   "title": "Golan Laser Battery",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Hoth-Light/hires/golanlaserbattery.png",
+   "sha256": "b1cd144de34b0dbfafde355c1cf36a877e07c485db2ca66fd9740111482d4d8b",
+   "size": [
+    557,
+    367
+   ],
+   "folder": "Hoth-Light"
+  },
+  "2_69": {
+   "title": "•Gold 2",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Light/hires/gold2.png",
+   "sha256": "16e19cea9818fbadf951d7d1feda5bdcde6a7a1d5bf157565325cb468de7e92b",
+   "size": [
+    559,
+    350
+   ],
+   "folder": "ANewHope-Light"
+  },
+  "1_142": {
+   "title": "•Gold 5",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/gold5.png",
+   "sha256": "3d73fd054675683f7e3d53cd087d41bc46c84c1512a20c0c7de842e9c677f8e8",
+   "size": [
+    559,
+    350
+   ],
+   "folder": "Premiere-Light"
+  },
+  "2_33": {
+   "title": "Grappling Hook",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Light/hires/grapplinghook.png",
+   "sha256": "cbde13eec0f32d4450b1cf1ac148b236aed891eabe257e6c8e032bee1a08bb7a",
+   "size": [
+    557,
+    367
+   ],
+   "folder": "ANewHope-Light"
+  },
+  "11_18": {
+   "title": "•Great Shot, Kid!",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Tatooine-Light/hires/greatshotkid.png",
+   "sha256": "ed034fbc45c3da2f6bb338977b914adf74c7ea56664baa6213da3fee884deeb8",
+   "size": [
+    549,
+    370
+   ],
+   "folder": "Tatooine-Light"
+  },
+  "2_49": {
+   "title": "•Grimtaash",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Light/hires/grimtaash.png",
+   "sha256": "97c3592571a11cabc3114ff1534c062d82153f03ef469a2a5a29dc9a0cc1b1a6",
+   "size": [
+    557,
+    369
+   ],
+   "folder": "ANewHope-Light"
+  },
+  "7_19": {
+   "title": "•Grondorn Muse",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/SpecialEdition-Light/hires/grondornmuse.png",
+   "sha256": "e5f2e3a3c1c2936a328e14e24b41253f1e9bf6fc37638af7a9c52bef1fa5a065",
+   "size": [
+    559,
+    375
+   ],
+   "folder": "SpecialEdition-Light"
+  },
+  "1_11": {
+   "title": "•Han Solo",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/hansolo.png",
+   "sha256": "850ac651d8b5a3eeb82a8016b1769592200db4b768d8ae0ca9d0138ac0a30b39",
+   "size": [
+    559,
+    375
+   ],
+   "folder": "Premiere-Light"
+  },
+  "1_154": {
+   "title": "•Han's Heavy Blaster Pistol",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/hansheavyblasterpistol.png",
+   "sha256": "6d49b0c503b3af7b77eabd3f6d14298664897119920139ffa6545e8e43f0c343",
+   "size": [
+    559,
+    367
+   ],
+   "folder": "Premiere-Light"
+  },
+  "4_10": {
+   "title": "•Han's Toolkit",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Dagobah-Light/hires/hanstoolkit.png",
+   "sha256": "7fd7d8e9b2fb15a3b05f92ab99a78979df27901ac7836d63c0f7da8dc95989ab",
+   "size": [
+    559,
+    374
+   ],
+   "folder": "Dagobah-Light"
+  },
+  "5_24": {
+   "title": "•Haven",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/CloudCity-Light/hires/haven.png",
+   "sha256": "e7942e4e4d8e3a49b73c98c94b81c14b1587265f197d74afb1d89940cab86dae",
+   "size": [
+    557,
+    367
+   ],
+   "folder": "CloudCity-Light"
+  },
+  "1_85": {
+   "title": "Hear Me Baby, Hold Together",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/hearmebabyholdtogether.png",
+   "sha256": "87a7deec3663d969939c246b5c2caadd473fb7c2d47481275035aa46d51c5216",
+   "size": [
+    557,
+    369
+   ],
+   "folder": "Premiere-Light"
+  },
+  "2_9": {
+   "title": "•Het Nkik",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Light/hires/hetnkik.png",
+   "sha256": "5fed7cf1f69f02d63786072148570708b5fa77a4d38e15f75f6dcdc36d706b66",
+   "size": [
+    557,
+    375
+   ],
+   "folder": "ANewHope-Light"
+  },
+  "7_136": {
+   "title": "Hidden Base / Systems Will Slip Through Your Fingers",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/SpecialEdition-Light/hires/hiddenbase.png",
+   "sha256": "52839f07cc9c444cd4d1d9f59f9f6a52bdaee31f160aaa35eae64c099d212b8a",
+   "size": [
+    555,
+    431
+   ],
+   "folder": "SpecialEdition-Light"
+  },
+  "5_50": {
+   "title": "•Higher Ground",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/CloudCity-Light/hires/higherground.png",
+   "sha256": "e05fd0bea7a0396e82677894f91abb158841f321d546894d196ab86907e45971",
+   "size": [
+    557,
+    369
+   ],
+   "folder": "CloudCity-Light"
+  },
+  "5_26": {
+   "title": "•Hindsight (Readable)",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/CloudCity-Light/hires/hindsight_readable.png",
+   "sha256": "e7440ad0126bba1525f32e0e8a14b50f14506781f660a91ade625826fa9268fe",
+   "size": [
+    559,
+    369
+   ],
+   "folder": "CloudCity-Light"
+  },
+  "6_18": {
+   "title": "H'nemthe",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/JabbasPalace-Light/hires/hnemthe.png",
+   "sha256": "e317ba6510848763f3c0e19bb027ab408b35f3d373e8ab9f1b7f70481da2273f",
+   "size": [
+    557,
+    375
+   ],
+   "folder": "JabbasPalace-Light"
+  },
+  "3_60": {
+   "title": "•Hoth: Echo Med Lab",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Hoth-Light/hires/hothechomedlab.png",
+   "sha256": "ca8d9507911fed77f39f1f09890cb69afc4466e35ebca3c995db80824389592e",
+   "size": [
+    834,
+    344
+   ],
+   "folder": "Hoth-Light"
+  },
+  "2_50": {
+   "title": "Houjix",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Light/hires/houjix.png",
+   "sha256": "50a90bb45bed30cfe710ad610eaee00cbb4cfa931c7bdfd06a74ac381a289d89",
+   "size": [
+    557,
+    369
+   ],
+   "folder": "ANewHope-Light"
+  },
+  "10_8": {
+   "title": "Houjix & Out Of Nowhere",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ReflectionsII-Light/hires/houjix&outofnowhere.png",
+   "sha256": "f6b2d555399d3337fe6255585948e343d6ceb8cadd8a7278741b7e4962acfb87",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "ReflectionsII-Light"
+  },
+  "1_37": {
+   "title": "Hydroponics Station",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/hydroponicsstation.png",
+   "sha256": "c4d53a9ec2e116d7a6f1b7cc4f489c966af8ebf37f9d07af8343c2c911508384",
+   "size": [
+    559,
+    374
+   ],
+   "folder": "Premiere-Light"
+  },
+  "1_88": {
+   "title": "Hyper Escape",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/hyperescape.png",
+   "sha256": "7c789b2f89045003323e3032ca47648e70b01e94740ee80a77ae76a45fec6b43",
+   "size": [
+    557,
+    369
+   ],
+   "folder": "Premiere-Light"
+  },
+  "3_43": {
+   "title": "I Thought They Smelled Bad On The Outside",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Hoth-Light/hires/ithoughttheysmelledbadontheoutside.png",
+   "sha256": "7caae885745165c50a17e9ff30bb09923ccc85d160909e8ec97cdbcffdcb2f4d",
+   "size": [
+    557,
+    369
+   ],
+   "folder": "Hoth-Light"
+  },
+  "2_52": {
+   "title": "I'm Here To Rescue You",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Light/hires/imheretorescueyou.png",
+   "sha256": "a86b42076c8d4c6118a479737dbe13e5965ab6d884f5e03676060455e7936014",
+   "size": [
+    557,
+    369
+   ],
+   "folder": "ANewHope-Light"
+  },
+  "3_76": {
+   "title": "Infantry Mine",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Hoth-Light/hires/infantrymine.png",
+   "sha256": "05d161b4da5237ff81478f09ec5171676a13e8841969e179ec134f61456ea86f",
+   "size": [
+    557,
+    367
+   ],
+   "folder": "Hoth-Light"
+  },
+  "5_53": {
+   "title": "•Innocent Scoundrel",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/CloudCity-Light/hires/innocentscoundrel.png",
+   "sha256": "3c52ae11e634ef41f88851ad6c0d1336c5793dc36556edc5a0ab03ca0c10302a",
+   "size": [
+    557,
+    369
+   ],
+   "folder": "CloudCity-Light"
+  },
+  "5_54": {
+   "title": "Into The Ventilation Shaft, Lefty",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/CloudCity-Light/hires/intotheventilationshaftlefty.png",
+   "sha256": "8f6685200fb2c71e1def49a60000494353cf36bb796ab99d22668c8cdb496b9b",
+   "size": [
+    557,
+    369
+   ],
+   "folder": "CloudCity-Light"
+  },
+  "7_159": {
+   "title": "Intruder Missile",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/SpecialEdition-Light/hires/intrudermissile.png",
+   "sha256": "28e1b017625e5bd1102aac7b16cab58ee408927e149f7f6218e0ac34a085c508",
+   "size": [
+    559,
+    367
+   ],
+   "folder": "SpecialEdition-Light"
+  },
+  "3_44": {
+   "title": "•It Can Wait",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Hoth-Light/hires/itcanwait.png",
+   "sha256": "201bf3f530190c868398f448bbe7251f8af388c97ff7d7478be6621522576400",
+   "size": [
+    557,
+    369
+   ],
+   "folder": "Hoth-Light"
+  },
+  "1_91": {
+   "title": "I've Got A Bad Feeling About This",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/ivegotabadfeelingaboutthis.png",
+   "sha256": "3cd92aeadf9a0c019c39910a52eb7eea12649ae2edcf84d296cb769d93352680",
+   "size": [
+    557,
+    369
+   ],
+   "folder": "Premiere-Light"
+  },
+  "2_78": {
+   "title": "Jawa Ion Gun",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Light/hires/jawaiongun.png",
+   "sha256": "06192e924e7e5d315eb4ff01f4e3c94ade27daa6e51dbd18e65511af0e4f8f5b",
+   "size": [
+    557,
+    367
+   ],
+   "folder": "ANewHope-Light"
+  },
+  "1_155": {
+   "title": "Jedi Lightsaber",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/jedilightsaber.png",
+   "sha256": "d8aca28e8dbbbb0f29d335fbf23f7dad6523a0332cc4e8b1d1e511539b0c6eaf",
+   "size": [
+    557,
+    367
+   ],
+   "folder": "Premiere-Light"
+  },
+  "1_13": {
+   "title": "•Jek Porkins",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/jekporkins.png",
+   "sha256": "21f787a94a621c88f452260f43981084729742ae9e70e898c0a1ff79bbf519c8",
+   "size": [
+    559,
+    375
+   ],
+   "folder": "Premiere-Light"
+  },
+  "3_11": {
+   "title": "•Jeroen Webb",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Hoth-Light/hires/jeroenwebb.png",
+   "sha256": "7b804b00f02d237af189b10570eb66cc5326324e51a31c4d29ee2805bc1396ad",
+   "size": [
+    558,
+    375
+   ],
+   "folder": "Hoth-Light"
+  },
+  "3_12": {
+   "title": "•K-3PO (Kay-Threepio)",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Hoth-Light/hires/k3pokaythreepio.png",
+   "sha256": "7c696ea1f26deffd17a0668f089a56d3f43b5ddd2e2bd79d3884355a580f596a",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "Hoth-Light"
+  },
+  "1_15": {
+   "title": "•Kal'Falnl C'ndros",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/kalfalnlcndros.png",
+   "sha256": "ed8fd3e090c727befb387149af494bbc245b5897630435d1d50bc7588ec4761a",
+   "size": [
+    557,
+    375
+   ],
+   "folder": "Premiere-Light"
+  },
+  "5_4": {
+   "title": "•Kebyc",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/CloudCity-Light/hires/kebyc.png",
+   "sha256": "f435fb74cde87c88745345c08cb8b741280464d381195af8c2954fed1f864530",
+   "size": [
+    557,
+    375
+   ],
+   "folder": "CloudCity-Light"
+  },
+  "9_19": {
+   "title": "•Keir Santage",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/DeathStarII-Light/hires/keirsantage.png",
+   "sha256": "205281b4aa9999cefda521a01cd1aedc525268549ec52984afefde8ee116d5c1",
+   "size": [
+    559,
+    375
+   ],
+   "folder": "DeathStarII-Light"
+  },
+  "1_53": {
+   "title": "•K'lor'slug",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/klorslug.png",
+   "sha256": "f72cfe9a8f8b1381f1e6c2d2a6f1fb0d07e71acb1b5e2d0766e58c7720e759bf",
+   "size": [
+    557,
+    367
+   ],
+   "folder": "Premiere-Light"
+  },
+  "5_5": {
+   "title": "•Lando Calrissian",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/CloudCity-Light/hires/landocalrissian.png",
+   "sha256": "ceacb6bb109a1dd24d5afe6bb5bf56ed43b5f3a09f88bd17231c41334bb4b126",
+   "size": [
+    557,
+    375
+   ],
+   "folder": "CloudCity-Light"
+  },
+  "112_3": {
+   "title": "•Lando With Vibro-Ax",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/JabbasPalaceSealedDeck-Light/hires/landowithvibroax.png",
+   "sha256": "065cc00aeff3c5a3de209c5df46a3cdbf526022cb724515cf1e5ac968f131408",
+   "size": [
+    557,
+    375
+   ],
+   "folder": "JabbasPalaceSealedDeck-Light"
+  },
+  "7_68": {
+   "title": "•Legendary Starfighter",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/SpecialEdition-Light/hires/legendarystarfighter.png",
+   "sha256": "39ee426c78b66221a7ba03581ea69ee8cec54f7095d4f1a3f40fa349bd240f17",
+   "size": [
+    557,
+    367
+   ],
+   "folder": "SpecialEdition-Light"
+  },
+  "13_29": {
+   "title": "•Leia, Rebel Princess",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ReflectionsIII-Light/hires/leiarebelprincess.png",
+   "sha256": "ac447ca4101649476816244fb050735b3ea67dd21bb71f9eb4841edbc2642baf",
+   "size": [
+    549,
+    373
+   ],
+   "folder": "ReflectionsIII-Light"
+  },
+  "1_156": {
+   "title": "•Leia's Sporting Blaster",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/leiassportingblaster.png",
+   "sha256": "15190dd71376a3643bfbd7f3380a9bf62e18b3fb2857583736d5e8972f025f44",
+   "size": [
+    557,
+    367
+   ],
+   "folder": "Premiere-Light"
+  },
+  "6_26": {
+   "title": "•Leslomy Tacema",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/JabbasPalace-Light/hires/leslomytacema.png",
+   "sha256": "8f6e94e98ea9feb4910da96aba65e63e056f6406cbd95d62fdf5c4b0bf1b6b37",
+   "size": [
+    557,
+    375
+   ],
+   "folder": "JabbasPalace-Light"
+  },
+  "2_53": {
+   "title": "•Let The Wookiee Win",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Light/hires/letthewookieewin.png",
+   "sha256": "e1957c20da7d861e222574a424847f92667607eb222134620f1c83d2bb17da2f",
+   "size": [
+    557,
+    369
+   ],
+   "folder": "ANewHope-Light"
+  },
+  "9_23": {
+   "title": "•Lieutenant Telsij",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/DeathStarII-Light/hires/lieutenanttelsij.png",
+   "sha256": "601065986ea8dc341c987ba2febf3c9fbfe65deb3882a30236c50cdf55c13df9",
+   "size": [
+    559,
+    375
+   ],
+   "folder": "DeathStarII-Light"
+  },
+  "1_54": {
+   "title": "•Lightsaber Proficiency",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/lightsaberproficiency.png",
+   "sha256": "032718cba03a5c2a28df2465147349a31fa35f3e006871836b61abdb72ae0a66",
+   "size": [
+    557,
+    367
+   ],
+   "folder": "Premiere-Light"
+  },
+  "1_18": {
+   "title": "LIN-V8K (Elleyein-Veeatekay)",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/linv8k.png",
+   "sha256": "47f88e3700a3dd0c314c67d1a932a0c251bb326b62f784234989f5198231281b",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "Premiere-Light"
+  },
+  "104_2": {
+   "title": "Lone Rogue",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/EmpireStrikesBackIntroductoryTwoPlayerGame-Light/hires/lonerogue.png",
+   "sha256": "ddeffaa210e2736949ec4c96187b0e6a67da0d2148bbb5a0659a64169553011b",
+   "size": [
+    557,
+    369
+   ],
+   "folder": "EmpireStrikesBackIntroductoryTwoPlayerGame-Light"
+  },
+  "1_19": {
+   "title": "•Luke Skywalker",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/lukeskywalker.png",
+   "sha256": "3b8380bc7f515a8f8a979a2a1812edce0d47f5f86790562e446d8fa6c5eb0532",
+   "size": [
+    556,
+    375
+   ],
+   "folder": "Premiere-Light"
+  },
+  "5_90": {
+   "title": "•Luke's Blaster Pistol",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/CloudCity-Light/hires/lukesblasterpistol.png",
+   "sha256": "12b819e030c48f831ba151ffd64a436bec6f9a1bc423eeb39ef22d22daf0adb1",
+   "size": [
+    557,
+    367
+   ],
+   "folder": "CloudCity-Light"
+  },
+  "2_35": {
+   "title": "•Luke's Cape",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Light/hires/lukescape.png",
+   "sha256": "ced00dc0587b084184fac96ac4dfef2f05cf9c1e4119ff5400660f5fc6dcdc38",
+   "size": [
+    557,
+    367
+   ],
+   "folder": "ANewHope-Light"
+  },
+  "2_79": {
+   "title": "•Luke's Hunting Rifle",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Light/hires/lukeshuntingrifle.png",
+   "sha256": "8c9327924b5ba01e60053af6b2e9bd88c71ce1db58d9a8309bd1b896ff4e56b1",
+   "size": [
+    557,
+    367
+   ],
+   "folder": "ANewHope-Light"
+  },
+  "1_149": {
+   "title": "•Luke's X-34 Landspeeder",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/lukesx34landspeeder.png",
+   "sha256": "ff88688cc05db07e44380a59e50c3b7a45e3854f66513c343a2871ce60a301ad",
+   "size": [
+    559,
+    350
+   ],
+   "folder": "Premiere-Light"
+  },
+  "9_77": {
+   "title": "•Luminous",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/DeathStarII-Light/hires/luminous.png",
+   "sha256": "3d800d3eb909a2af18a58ade73dfc002f799b50a936d5a2c108092015ba2e79f",
+   "size": [
+    559,
+    350
+   ],
+   "folder": "DeathStarII-Light"
+  },
+  "2_12": {
+   "title": "M-HYD 'Binary' Droid",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Light/hires/mhydbinarydroid.png",
+   "sha256": "c08ec97adb96e18cfb898987efd74df9a6079fb4ec5e4eaffddfa0754f601132",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "ANewHope-Light"
+  },
+  "2_26": {
+   "title": "Magnetic Suction Tube",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Light/hires/magneticsuctiontube.png",
+   "sha256": "0ae793bf913ea684030587522a77e23a91635622b7ac917182eca00057d9cce6",
+   "size": [
+    559,
+    374
+   ],
+   "folder": "ANewHope-Light"
+  },
+  "3_13": {
+   "title": "•Major Bren Derlin",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Hoth-Light/hires/majorbrenderlin.png",
+   "sha256": "696588ec8508fafa3cc994a07e18e935333ec4d73b5f608fcc30a72231286af6",
+   "size": [
+    559,
+    375
+   ],
+   "folder": "Hoth-Light"
+  },
+  "1_55": {
+   "title": "•Mantellian Savrip",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/mantelliansavrip.png",
+   "sha256": "fc4f0ee1741651afcd831929640c8069b781a093bea8408259dbeccc569ebc0e",
+   "size": [
+    557,
+    367
+   ],
+   "folder": "Premiere-Light"
+  },
+  "6_28": {
+   "title": "•Max Rebo",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/JabbasPalace-Light/hires/maxrebo.png",
+   "sha256": "4a805204e4167e2349b4cc6589c76cc424707e9148d3f55a3994d7d5560bd2ab",
+   "size": [
+    557,
+    375
+   ],
+   "folder": "JabbasPalace-Light"
+  },
+  "3_77": {
+   "title": "Medium Repeating Blaster Cannon",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Hoth-Light/hires/mediumrepeatingblastercannon.png",
+   "sha256": "cb4481ed0eb877d9be41a15a669baab871ef983c85dc963b33ac03a8ab8b1545",
+   "size": [
+    557,
+    367
+   ],
+   "folder": "Hoth-Light"
+  },
+  "2_36": {
+   "title": "Merc Sunlet",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Light/hires/mercsunlet.png",
+   "sha256": "a3d3dae659b1cc8f8d9598158339da924f7370ec463c7789a3341a0a1c80171c",
+   "size": [
+    557,
+    367
+   ],
+   "folder": "ANewHope-Light"
+  },
+  "10_12": {
+   "title": "•Mirax Terrik",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ReflectionsII-Light/hires/miraxterrik.png",
+   "sha256": "15328db63f637ebffee09b20207136c64db5a69069ec8f666a1a3549ede617e5",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "ReflectionsII-Light"
+  },
+  "6_89": {
+   "title": "Mos Eisley Blaster",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/JabbasPalace-Light/hires/moseisleyblaster.png",
+   "sha256": "073bba14654031c245cf1e2ebd8340f363920f689ccd343d9bd0305e0d4ef7bb",
+   "size": [
+    557,
+    367
+   ],
+   "folder": "JabbasPalace-Light"
+  },
+  "2_80": {
+   "title": "Motti Seeker",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Light/hires/mottiseeker.png",
+   "sha256": "31dfd6a7051e2821a2ec2cac1c19f5931e26dd604d06efa9376b485aedd58f20",
+   "size": [
+    557,
+    367
+   ],
+   "folder": "ANewHope-Light"
+  },
+  "1_96": {
+   "title": "Move Along...",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/movealong.png",
+   "sha256": "6f398a2429027da67d84b5758b7cbd10aacee6d41854b56ab8265d253d50d755",
+   "size": [
+    557,
+    369
+   ],
+   "folder": "Premiere-Light"
+  },
+  "4_57": {
+   "title": "•Moving To Attack Position",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Dagobah-Light/hires/movingtoattackposition.png",
+   "sha256": "b4bfaf27b4d66028ab23417690c48b2a6ff6a271b1844dfd444a1dc95cd374d2",
+   "size": [
+    557,
+    369
+   ],
+   "folder": "Dagobah-Light"
+  },
+  "4_4": {
+   "title": "Mynock",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Dagobah-Light/hires/mynock.png",
+   "sha256": "dde76005dfc70b2ac64e2e563089302792bb0e1bf9dfdc664c092a0b88074967",
+   "size": [
+    559,
+    339
+   ],
+   "folder": "Dagobah-Light"
+  },
+  "12_79": {
+   "title": "•Naboo: Battle Plains",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Coruscant-Light/hires/naboobattleplains.png",
+   "sha256": "7b4e02ee8ceefc2dc772c5c8408a9f29a672cd936831c0ffff80794f03521814",
+   "size": [
+    834,
+    344
+   ],
+   "folder": "Coruscant-Light"
+  },
+  "13_32": {
+   "title": "•Naboo: Theed Palace Generator Core",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ReflectionsIII-Light/hires/nabootheedpalacegeneratorcore.png",
+   "sha256": "3f57dfd98f37b9ac81cc436f0e5697c4e6a56cb2ae55e36d691218b8f4b6a356",
+   "size": [
+    834,
+    344
+   ],
+   "folder": "ReflectionsIII-Light"
+  },
+  "1_97": {
+   "title": "Nabrun Leids",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/nabrunleids.png",
+   "sha256": "381c042f94784746e4982e7932120df3650b051bdb575ed054c33c7c56a708f0",
+   "size": [
+    557,
+    369
+   ],
+   "folder": "Premiere-Light"
+  },
+  "1_98": {
+   "title": "Narrow Escape",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/narrowescape.png",
+   "sha256": "f6ab62fe6df0a3af916e652c962d332407eb6ffe4c4e30fa617eed94cc630e9f",
+   "size": [
+    557,
+    369
+   ],
+   "folder": "Premiere-Light"
+  },
+  "4_5": {
+   "title": "Nudj",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Dagobah-Light/hires/nudj.png",
+   "sha256": "f59ca7b59900bdcf143b18d09f53261e9a747110d1b83c07f673456a38a4f48d",
+   "size": [
+    559,
+    339
+   ],
+   "folder": "Dagobah-Light"
+  },
+  "1_21": {
+   "title": "•Obi-Wan Kenobi",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/obiwankenobi.png",
+   "sha256": "5cdf37e51fa0106996dfefe25e9ccaee09af3814dbf75c92041eb68f6b2799c3",
+   "size": [
+    559,
+    375
+   ],
+   "folder": "Premiere-Light"
+  },
+  "1_57": {
+   "title": "•Obi-Wan's Cape",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/obiwanscape.png",
+   "sha256": "05bd52f1fd88e1dea4aacd7b861b9c420b2fb77f0ddec7e121bfa4b511820bba",
+   "size": [
+    557,
+    367
+   ],
+   "folder": "Premiere-Light"
+  },
+  "10_15": {
+   "title": "•Obi-Wan's Journal",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ReflectionsII-Light/hires/obiwansjournal.png",
+   "sha256": "c8aa8af99bdc7d1559d2b6469e654da848e8282d41eafc74fb4568d1d565dbff",
+   "size": [
+    559,
+    374
+   ],
+   "folder": "ReflectionsII-Light"
+  },
+  "1_157": {
+   "title": "•Obi-Wan's Lightsaber",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/obiwanslightsaber.png",
+   "sha256": "e7c065d23282a224f87ac1418b5df1a07282a8710df94660c9b23f19d2469d6f",
+   "size": [
+    557,
+    367
+   ],
+   "folder": "Premiere-Light"
+  },
+  "1_100": {
+   "title": "Old Ben",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/oldben.png",
+   "sha256": "5e06dafc3ab4334413bed2b166b2c1e1e1e1ebe619b00ac9e6a930c6469199cf",
+   "size": [
+    557,
+    369
+   ],
+   "folder": "Premiere-Light"
+  },
+  "3_47": {
+   "title": "•One More Pass",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Hoth-Light/hires/onemorepass.png",
+   "sha256": "6e6166fbf17d7aaaa21d6f9ff9e280035be1a1170f3b4189823ebb07591d9a68",
+   "size": [
+    557,
+    369
+   ],
+   "folder": "Hoth-Light"
+  },
+  "3_64": {
+   "title": "•Ord Mantell",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Hoth-Light/hires/ordmantell.png",
+   "sha256": "c6e32089487a572b0dd9fe61dc1cc5a0b64c2bfdde3c2e2a8dbe257218b0496c",
+   "size": [],
+   "folder": "Hoth-Light"
+  },
+  "1_102": {
+   "title": "Out Of Nowhere",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/outofnowhere.png",
+   "sha256": "51e6dadd06595299d480ae295215d317342b4fd8b6591bf654739319f7621777",
+   "size": [
+    557,
+    369
+   ],
+   "folder": "Premiere-Light"
+  },
+  "1_22": {
+   "title": "•Owen Lars",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/owenlars.png",
+   "sha256": "4600a51cfc697981abf6121410a6191b01c03be98a9a5930038702adf5c6f9be",
+   "size": [
+    559,
+    375
+   ],
+   "folder": "Premiere-Light"
+  },
+  "6_31": {
+   "title": "•Palejo Reshad",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/JabbasPalace-Light/hires/palejoreshad.png",
+   "sha256": "d442140af67d43156fd674813369f798f506ce6fb4ffe35efba4927d81174ef5",
+   "size": [
+    557,
+    375
+   ],
+   "folder": "JabbasPalace-Light"
+  },
+  "1_103": {
+   "title": "Panic",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/panic.png",
+   "sha256": "5ba7149e2450aed7d6c208c0948098d0736f6f9527712489bc93cce0f61c19e3",
+   "size": [
+    548,
+    369
+   ],
+   "folder": "Premiere-Light"
+  },
+  "3_78": {
+   "title": "•Planet Defender Ion Cannon",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Hoth-Light/hires/planetdefenderioncannon.png",
+   "sha256": "aff1e48d7dcf3a4199580d5ecd5545d65a8afeea47625192b6c21b5a685dedee",
+   "size": [
+    557,
+    367
+   ],
+   "folder": "Hoth-Light"
+  },
+  "1_59": {
+   "title": "•Plastoid Armor",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/plastoidarmor.png",
+   "sha256": "dfe75f533fb7e0758d3727b0720d1bb090168c7a1b8a8488f38ec8d869fe74bb",
+   "size": [
+    557,
+    367
+   ],
+   "folder": "Premiere-Light"
+  },
+  "1_23": {
+   "title": "•Pops",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/pops.png",
+   "sha256": "3a838619e39daedad92918f8d3a79eee4217dfaf4301bccc10eb9f1ca238f4c8",
+   "size": [
+    559,
+    375
+   ],
+   "folder": "Premiere-Light"
+  },
+  "3_79": {
+   "title": "Power Harpoon",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Hoth-Light/hires/powerharpoon.png",
+   "sha256": "58373ae2831495c54f9ba5f8f4a00c956926133cf275329145e595fd5faaf422",
+   "size": [
+    557,
+    367
+   ],
+   "folder": "Hoth-Light"
+  },
+  "5_7": {
+   "title": "•Princess Leia",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/CloudCity-Light/hires/princessleia.png",
+   "sha256": "0eb14b5139f5e94a3ad0f7fc1c09a74a5bc256a0e53a1ea9483e3d750378b522",
+   "size": [
+    559,
+    375
+   ],
+   "folder": "CloudCity-Light"
+  },
+  "1_158": {
+   "title": "Proton Torpedoes",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/protontorpedoes.png",
+   "sha256": "88d900e772e95a983e8542304a8fc83deea6264b84dd4c05f3dc58f7a190475b",
+   "size": [
+    557,
+    367
+   ],
+   "folder": "Premiere-Light"
+  },
+  "6_33": {
+   "title": "•Pucumir Thryss",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/JabbasPalace-Light/hires/pucumirthryss.png",
+   "sha256": "d7fea2c54b1db8dfd05d4b9a5d46daca64247329673dd1800e7e0d3e4c5cc52d",
+   "size": [
+    557,
+    375
+   ],
+   "folder": "JabbasPalace-Light"
+  },
+  "5_64": {
+   "title": "•Punch It!",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/CloudCity-Light/hires/punchit.png",
+   "sha256": "a48283c060c24c77842b8ea7b5e6da565457f63c836d2d7d5e55f285a73471b4",
+   "size": [
+    557,
+    369
+   ],
+   "folder": "CloudCity-Light"
+  },
+  "5_65": {
+   "title": "•Put That Down",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/CloudCity-Light/hires/putthatdown.png",
+   "sha256": "160cd103de8277c70e539cd701a30e559ab357d907f659e96bc007dbc345ce58",
+   "size": [
+    557,
+    369
+   ],
+   "folder": "CloudCity-Light"
+  },
+  "1_159": {
+   "title": "Quad Laser Cannon",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/quadlasercannon.png",
+   "sha256": "b857019780108a622724fb790f7df54dfd4dc15917a8a47b948aaf3a13ebd833",
+   "size": [
+    557,
+    367
+   ],
+   "folder": "Premiere-Light"
+  },
+  "1_111": {
+   "title": "•Solo Han",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/solohan.png",
+   "sha256": "96e07b758d951867c17b6b63735ca697adac4f5525a0d7119179815414c4a2e9",
+   "size": [
+    557,
+    369
+   ],
+   "folder": "Premiere-Light"
+  },
+  "2_73": {
+   "title": "•Tantive IV",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Light/hires/tantiveiv.png",
+   "sha256": "d58c01b99d73e3664f8e5c496dab69c4fd799725865b62d054490803bff2391c",
+   "size": [
+    559,
+    350
+   ],
+   "folder": "ANewHope-Light"
+  },
+  "1_119": {
+   "title": "•Warrior's Courage",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Light/hires/warriorscourage.png",
+   "sha256": "5666f044ec947465e8aebdd4c8abad0ca01c77dfeec1d7eac2f1efb5db67c28c",
+   "size": [
+    557,
+    369
+   ],
+   "folder": "Premiere-Light"
+  },
+  "4_174": {
+   "title": "•4-LOM's Concussion Rifle",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Dagobah-Dark/hires/4lomsconcussionrifle.png",
+   "sha256": "ad4fd98e00e4fb8fb4f140f8c5b1556e6ea461157a8591996248b1b36a991f70",
+   "size": [
+    557,
+    373
+   ],
+   "folder": "Dagobah-Dark"
+  },
+  "1_163": {
+   "title": "•5D6-RA-7 (Fivedesix)",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/5d6ra7.png",
+   "sha256": "90106d50c81015b198e03d440a7eb10bab97da4b60078ce8107102780966bc39",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "1_208": {
+   "title": "•A Disturbance In The Force",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/adisturbanceintheforce.png",
+   "sha256": "e08daad5cc34d6743e502e5b8c6abde74b63aaad59e2247a0d83eea02e6feada",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "5_110": {
+   "title": "•Ability, Ability, Ability",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/CloudCity-Dark/hires/abilityabilityability.png",
+   "sha256": "9a15bf134b7dc6c34ba84d1b5b4e03d78776f76e6a773e4104551cdc65c996af",
+   "size": [
+    557,
+    371
+   ],
+   "folder": "CloudCity-Dark"
+  },
+  "1_164": {
+   "title": "•Admiral Motti",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/admiralmotti.png",
+   "sha256": "1ad9f1d2367433350a8b175765dadea554620f5c7add18b37193159503b58d6b",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "3_82": {
+   "title": "•Admiral Ozzel",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Hoth-Dark/hires/admiralozzel.png",
+   "sha256": "c409841fc10df3c03fe00bc303083ed1e0ba5a7c2fcd34fb8f86e316f8e625dc",
+   "size": [
+    551,
+    362
+   ],
+   "folder": "Hoth-Dark"
+  },
+  "2_82": {
+   "title": "•••Advosze",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Dark/hires/advosze.png",
+   "sha256": "3c0fa37349cf24a0813c5e538457b197c3ef7c1f7e93b342eb2f980191951cfb",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "ANewHope-Dark"
+  },
+  "5_112": {
+   "title": "•All Too Easy",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/CloudCity-Dark/hires/alltooeasy.png",
+   "sha256": "4154ad544f3c578aca26815575370014281949fedf6a75878c6d981d410af92a",
+   "size": [
+    557,
+    371
+   ],
+   "folder": "CloudCity-Dark"
+  },
+  "6_141": {
+   "title": "•All Wrapped Up",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/JabbasPalace-Dark/hires/allwrappedup.png",
+   "sha256": "d60f7d85a8ca6f0a16eae1c4f849dab34c030536fa7184f43907b8f332a0c016",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "JabbasPalace-Dark"
+  },
+  "12_128": {
+   "title": "•Allegations Of Corruption",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Coruscant-Dark/hires/allegationsofcorruption.png",
+   "sha256": "0108d39a1c3b1ea99fcdc3ac5aa7c4c37d1b2f3fdccc504fcd5cb2e5ac7c976f",
+   "size": [
+    549,
+    373
+   ],
+   "folder": "Coruscant-Dark"
+  },
+  "13_52": {
+   "title": "•Allegations Of Corruption",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ReflectionsIII-Dark/hires/allegationsofcorruption.png",
+   "sha256": "6bb9e63c954ee2a4c61aebcbabe3b0df6689b060fc082dbb281636b38b6b548a",
+   "size": [
+    549,
+    373
+   ],
+   "folder": "ReflectionsIII-Dark"
+  },
+  "6_174": {
+   "title": "Antipersonnel Laser Cannon",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/JabbasPalace-Dark/hires/antipersonnellasercannon.png",
+   "sha256": "48818731561fb3b88c1d43279faaf5a6dd6d4da3fe869ec2ee868d89479fe3a3",
+   "size": [
+    557,
+    369
+   ],
+   "folder": "JabbasPalace-Dark"
+  },
+  "10_31": {
+   "title": "•Arica",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ReflectionsII-Dark/hires/arica.png",
+   "sha256": "0dabcf3cb7ec1784c36fca1a7ebd965bc2553d29e6a14433297dd0631aaa5248",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "ReflectionsII-Dark"
+  },
+  "1_311": {
+   "title": "Assault Rifle",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/assaultrifle.png",
+   "sha256": "245cefea3e044bba162ae1fd28d69e7c270f9314a0dcae147e9445d2669ae7f8",
+   "size": [
+    557,
+    373
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "2_116": {
+   "title": "•Astromech Shortage",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Dark/hires/astromechshortage.png",
+   "sha256": "93839adc69c8edfa972658d10d4aa2671f4932a9f060e510d5a8d9a52c155f57",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "ANewHope-Dark"
+  },
+  "3_158": {
+   "title": "AT-AT Cannon",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Hoth-Dark/hires/atatcannon.png",
+   "sha256": "3e47309daca5382e14fe1cca767f204a27cc40c36408be15caabc6fce005347c",
+   "size": [
+    557,
+    373
+   ],
+   "folder": "Hoth-Dark"
+  },
+  "5_131": {
+   "title": "•Atmospheric Assault",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/CloudCity-Dark/hires/atmosphericassault.png",
+   "sha256": "4add3226a2f772e3e2f0f66c8e304783ec2a6c4a445ee64a4aa277955c360fd9",
+   "size": [
+    557,
+    371
+   ],
+   "folder": "CloudCity-Dark"
+  },
+  "13_53": {
+   "title": "•Aurra Sing's Blaster Rifle",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ReflectionsIII-Dark/hires/aurrasingsblasterrifle.png",
+   "sha256": "32e3d136473e76e229c47449d6cc5c577c5601f1bfb7d580e2c70b841b82c2e2",
+   "size": [
+    549,
+    373
+   ],
+   "folder": "ReflectionsIII-Dark"
+  },
+  "1_209": {
+   "title": "Baniss Keeg",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/banisskeeg.png",
+   "sha256": "22364c9e865a793e1820eda703a0d058930fee1f9c27b0038ee1a1c839c0aa0c",
+   "size": [
+    557,
+    371
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "7_221": {
+   "title": "••Bantha Herd",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/SpecialEdition-Dark/hires/banthaherd.png",
+   "sha256": "0faf89aa3150c200ae604b566653ea1287ecb36578c43c0f2a6bf7db227b9a4f",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "SpecialEdition-Dark"
+  },
+  "6_96": {
+   "title": "•Barada",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/JabbasPalace-Dark/hires/barada.png",
+   "sha256": "6b4d49af09f2e12306ff1af2eaee0f2561668d62ada77a6dc34da0e3560d6b22",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "JabbasPalace-Dark"
+  },
+  "6_97": {
+   "title": "•Beedo",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/JabbasPalace-Dark/hires/beedo.png",
+   "sha256": "12d5bad045494fdb8707703c446918537fcec4d5e343ac7458107f6192144fa7",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "JabbasPalace-Dark"
+  },
+  "2_117": {
+   "title": "Besieged",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Dark/hires/besieged.png",
+   "sha256": "efe18df65bc6eb8971973dd99ddf7229af33705ea79507cd07d9d02a4b8be1a5",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "ANewHope-Dark"
+  },
+  "2_156": {
+   "title": "Bespin Motors Void Spider THX 1138",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Dark/hires/bespinmotorsvoidspiderthx1138.png",
+   "sha256": "c2d6179797a2abdf51e65a968a61ad56451944ac0b2ef7c2c9897fcab6cbbebd",
+   "size": [
+    559,
+    350
+   ],
+   "folder": "ANewHope-Dark"
+  },
+  "2_151": {
+   "title": "•Black 4",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Dark/hires/black4.png",
+   "sha256": "98156c451eb4d71bd0102dfee2c5475932bba005a180b9e2a64baef6dd60f38c",
+   "size": [
+    559,
+    350
+   ],
+   "folder": "ANewHope-Dark"
+  },
+  "106_10": {
+   "title": "•••Black Squadron TIE",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/OfficialTournamentSealedDeck-Dark/hires/blacksquadrontie.png",
+   "sha256": "492f49646588e428e67e0c46076555b2fbfd98dd15d0c920991008c315ed20d1",
+   "size": [
+    559,
+    350
+   ],
+   "folder": "OfficialTournamentSealedDeck-Dark"
+  },
+  "5_132": {
+   "title": "•Blasted Droid",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/CloudCity-Dark/hires/blasteddroid.png",
+   "sha256": "342325d5ea8513e873f76807bbba4c9d417d4f6caf848d39bc79eaac494ee214",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "CloudCity-Dark"
+  },
+  "1_211": {
+   "title": "Blaster Rack",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/blasterrack.png",
+   "sha256": "03c143eec0bfab73389a9c74534065bbb3a363bde03686d234c451b6bf84e271",
+   "size": [
+    557,
+    371
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "1_312": {
+   "title": "Blaster Rifle",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/blasterrifle.png",
+   "sha256": "83eadb6ed71b4e67571074b2ac76c76a0a3a86e5bfea5820f4ff05de7832181b",
+   "size": [
+    557,
+    373
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "1_199": {
+   "title": "Blaster Scope",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/blasterscope.png",
+   "sha256": "b901ead3d9f65c4b997bcf3a6b346969689c7c627b2db42ef5fa2468a1c6a3da",
+   "size": [
+    557,
+    373
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "3_154": {
+   "title": "•Blizzard 1",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Hoth-Dark/hires/blizzard1.png",
+   "sha256": "6cae06166b64c9b31bc4b23a82e0616e101982c7e3c91541c3ad726a158e6bbf",
+   "size": [
+    559,
+    350
+   ],
+   "folder": "Hoth-Dark"
+  },
+  "3_155": {
+   "title": "•Blizzard 2",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Hoth-Dark/hires/blizzard2.png",
+   "sha256": "754f9516def71e2a985e5dcaed68eb64a447c80f0b30abc18df2c385a17c5e70",
+   "size": [
+    559,
+    350
+   ],
+   "folder": "Hoth-Dark"
+  },
+  "3_156": {
+   "title": "•Blizzard Scout 1",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Hoth-Dark/hires/blizzardscout1.png",
+   "sha256": "2eeeaea945c7eb34528962304f02589703600509c1538359101998f430eef941",
+   "size": [
+    559,
+    350
+   ],
+   "folder": "Hoth-Dark"
+  },
+  "3_157": {
+   "title": "•••Blizzard Walker",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Hoth-Dark/hires/blizzardwalker.png",
+   "sha256": "20b8cada87cf2a3002440dc564522d442e00a90039e82f20e702ffeac128633d",
+   "size": [
+    559,
+    350
+   ],
+   "folder": "Hoth-Dark"
+  },
+  "13_57": {
+   "title": "•Blockade Flagship: Hallway",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ReflectionsIII-Dark/hires/blockadeflagshiphallway.png",
+   "sha256": "4a0ce376c5520ab7194ed6ec163f57fe48f564eabf46b08bf542af3a3d6173bd",
+   "size": [
+    834,
+    344
+   ],
+   "folder": "ReflectionsIII-Dark"
+  },
+  "5_91": {
+   "title": "•Boba Fett",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/CloudCity-Dark/hires/bobafett.png",
+   "sha256": "f99214f1c6335e8c87be73d59dce51d768271498592417bbf1d8ffdc703b8502",
+   "size": [
+    557,
+    378
+   ],
+   "folder": "CloudCity-Dark"
+  },
+  "7_167": {
+   "title": "•Boba Fett",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/SpecialEdition-Dark/hires/bobafett.png",
+   "sha256": "c16568e812ea59e64dd81383331331bf95d7f0b410d2067990c2cbc2d9c9f68c",
+   "size": [
+    557,
+    378
+   ],
+   "folder": "SpecialEdition-Dark"
+  },
+  "5_179": {
+   "title": "•Boba Fett's Blaster Rifle",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/CloudCity-Dark/hires/bobafettsblasterrifle.png",
+   "sha256": "9090c4c6cdf5adb40bd87bb03634869ae36d8f97037762a7b4d03df8314bac33",
+   "size": [
+    557,
+    373
+   ],
+   "folder": "CloudCity-Dark"
+  },
+  "4_108": {
+   "title": "Bog-wing",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Dagobah-Dark/hires/bogwing.png",
+   "sha256": "f1fb67fd7b3b5c9c1c316666c8fb7e43dd3e996900a468e6fecf142168afb0f7",
+   "size": [
+    559,
+    349
+   ],
+   "folder": "Dagobah-Dark"
+  },
+  "1_313": {
+   "title": "Boosted TIE Cannon",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/boostedtiecannon.png",
+   "sha256": "94134f835c852fbf9792c5ab67b38792cac3034c514af27759b08707bbaa686b",
+   "size": [
+    559,
+    373
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "4_92": {
+   "title": "•Bossk",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Dagobah-Dark/hires/bossk.png",
+   "sha256": "8e9bba69bc569aab7e3f35b9bd030fcf2ce660b60f0579993f6dbb6134e019bf",
+   "size": [
+    559,
+    378
+   ],
+   "folder": "Dagobah-Dark"
+  },
+  "5_113": {
+   "title": "Bounty",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/CloudCity-Dark/hires/bounty.png",
+   "sha256": "9864746ad441d95f8489dfb2e6d9cddb8fd961c80da3ade7c3c34f8aff803253",
+   "size": [
+    557,
+    371
+   ],
+   "folder": "CloudCity-Dark"
+  },
+  "6_142": {
+   "title": "Cane Adiss",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/JabbasPalace-Dark/hires/caneadiss.png",
+   "sha256": "f5afea146f8cdcb60cade83da406e45263c069c5af66d72277012f556f9be400",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "JabbasPalace-Dark"
+  },
+  "9_101": {
+   "title": "•Captain Jonus",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/DeathStarII-Dark/hires/captainjonus.png",
+   "sha256": "3aadb24b0fe87824f2133e037b151a635ce03992a87c71d2347722fad2abc1b0",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "DeathStarII-Dark"
+  },
+  "2_83": {
+   "title": "•Captain Khurgee",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Dark/hires/captainkhurgee.png",
+   "sha256": "f412fc52c7edfc0adb6a30352e33d58b5327099cd2e3bc063558e144d7bb96b4",
+   "size": [
+    551,
+    362
+   ],
+   "folder": "ANewHope-Dark"
+  },
+  "3_84": {
+   "title": "•Captain Lennox",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Hoth-Dark/hires/captainlennox.png",
+   "sha256": "5f8318f118d7b503d93b2d0fbc5650ad7d81efabf66a8dc9b41bf8d031728b7d",
+   "size": [
+    551,
+    362
+   ],
+   "folder": "Hoth-Dark"
+  },
+  "4_93": {
+   "title": "•Captain Needa",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Dagobah-Dark/hires/captainneeda.png",
+   "sha256": "01946b3a7bdbe572b5b63ae4aaad257dd6eb33fbce5321443b5221101fbbdf65",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "Dagobah-Dark"
+  },
+  "3_85": {
+   "title": "•Captain Piett",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Hoth-Dark/hires/captainpiett.png",
+   "sha256": "0ba7da164f554b780ec05fc3475eb49edf8bae4836ac1d1f2d0cf1bf1664d060",
+   "size": [
+    551,
+    362
+   ],
+   "folder": "Hoth-Dark"
+  },
+  "5_107": {
+   "title": "•Carbonite Chamber Console",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/CloudCity-Dark/hires/carbonitechamberconsole.png",
+   "sha256": "385b89869e3fec8052de4464d2fe74260acdcfe1e5b1ebc7ca77247d60fa2c77",
+   "size": [
+    557,
+    373
+   ],
+   "folder": "CloudCity-Dark"
+  },
+  "106_11": {
+   "title": "•Chall Bekan",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/OfficialTournamentSealedDeck-Dark/hires/challbekan.png",
+   "sha256": "463fec0bce742abda6b955b7a052adbc024880b01716a1da1b496b4b23dd0139",
+   "size": [
+    557,
+    378
+   ],
+   "folder": "OfficialTournamentSealedDeck-Dark"
+  },
+  "1_165": {
+   "title": "•Chief Bast",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/chiefbast.png",
+   "sha256": "8782db70b005f76ad57bc0258f4111e488cdde60f6d01c10caae2407fa554014",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "5_93": {
+   "title": "•Chief Retwin",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/CloudCity-Dark/hires/chiefretwin.png",
+   "sha256": "049ebe2bdde95cb5781df05c4f6195f42924c6c7b5a0ffabf86e524982f93d9c",
+   "size": [
+    551,
+    362
+   ],
+   "folder": "CloudCity-Dark"
+  },
+  "5_180": {
+   "title": "Cloud City Blaster",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/CloudCity-Dark/hires/cloudcityblaster.png",
+   "sha256": "cefe71be9afd0f67e3eddacfc39dd5d4c03e6033134a9ef4b264c5e7a2eacb34",
+   "size": [
+    557,
+    373
+   ],
+   "folder": "CloudCity-Dark"
+  },
+  "5_167": {
+   "title": "•Cloud City: Chasm Walkway",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/CloudCity-Dark/hires/cloudcitychasmwalkway.png",
+   "sha256": "d5edf09bf0e049aff832a49f2c1152b2a92790c4e687038d02d278a1584fd9ad",
+   "size": [
+    834,
+    344
+   ],
+   "folder": "CloudCity-Dark"
+  },
+  "13_60": {
+   "title": "•Colo Claw Fish",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ReflectionsIII-Dark/hires/coloclawfish.png",
+   "sha256": "4388c6fd72e4b435c094a03ffdd57da7309bf76d0b664b8b6e58a7a8c3c58663",
+   "size": [
+    549,
+    373
+   ],
+   "folder": "ReflectionsIII-Dark"
+  },
+  "7_224": {
+   "title": "•Come Here You Big Coward",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/SpecialEdition-Dark/hires/comehereyoubigcoward.png",
+   "sha256": "d3e801c248c9c2800109f5b68aef0057ee257901891c673a0961ff3342a880fe",
+   "size": [
+    557,
+    371
+   ],
+   "folder": "SpecialEdition-Dark"
+  },
+  "2_118": {
+   "title": "Come With Me",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Dark/hires/comewithme.png",
+   "sha256": "9121c243e89f96adac0039e14acd6de2d7e7cfde9086bb7b8daa178ff5fe29f9",
+   "size": [
+    554,
+    371
+   ],
+   "folder": "ANewHope-Dark"
+  },
+  "4_94": {
+   "title": "•••Comm Chief",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Dagobah-Dark/hires/commchief.png",
+   "sha256": "5a9aa142135e26398d464323a98f37f5e0b00aede7646fde3cf554988075b514",
+   "size": [
+    551,
+    362
+   ],
+   "folder": "Dagobah-Dark"
+  },
+  "4_95": {
+   "title": "•Commander Brandei",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Dagobah-Dark/hires/commanderbrandei.png",
+   "sha256": "ea1df43dbd7668dda0a003aabaf139a8557ee7c914812e084b22592846dbb7cb",
+   "size": [
+    551,
+    362
+   ],
+   "folder": "Dagobah-Dark"
+  },
+  "5_96": {
+   "title": "•Commander Desanne",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/CloudCity-Dark/hires/commanderdesanne.png",
+   "sha256": "6d969c57535b81e303b7a74be5b0526de3f0bdb25af6bbcb856b456db12c96b3",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "CloudCity-Dark"
+  },
+  "4_97": {
+   "title": "•Commander Nemet",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Dagobah-Dark/hires/commandernemet.png",
+   "sha256": "791cb0044c11cbc9c8e5e5ca870d92344b262ed1730448c055947c09f56947a0",
+   "size": [
+    551,
+    362
+   ],
+   "folder": "Dagobah-Dark"
+  },
+  "1_167": {
+   "title": "•Commander Praji",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/commanderpraji.png",
+   "sha256": "2231c2c1bfa2c4f48fc611b73f04ce9ceca624df9fe9b27ed3c2dcf35be97a8e",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "3_119": {
+   "title": "ComScan Detection",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Hoth-Dark/hires/comscandetection.png",
+   "sha256": "2a7bd012dcefc1e75644e0db0c7d3fbcfb6fe26c30ffbe8c3c730ef8cddcfb4a",
+   "size": [
+    557,
+    371
+   ],
+   "folder": "Hoth-Dark"
+  },
+  "13_62": {
+   "title": "•Conduct Your Search",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ReflectionsIII-Dark/hires/conductyoursearch.png",
+   "sha256": "f7a6019160e8d93539cf1e67ef6d005f910aa8f9153b04763fcb1806b2545072",
+   "size": [
+    549,
+    373
+   ],
+   "folder": "ReflectionsIII-Dark"
+  },
+  "2_152": {
+   "title": "•Conquest",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Dark/hires/conquest.png",
+   "sha256": "8424d276c73662d4f7c51e1b3d19b7bd64f50a5f219d4471057ddfa691984adc",
+   "size": [
+    559,
+    350
+   ],
+   "folder": "ANewHope-Dark"
+  },
+  "7_278": {
+   "title": "•Coruscant: Imperial Square",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/SpecialEdition-Dark/hires/coruscantimperialsquare.png",
+   "sha256": "f7839dd53f69df62a14fe468d6b63da4144e0b6d5d856f6cf6271f554eb37263",
+   "size": [
+    834,
+    344
+   ],
+   "folder": "SpecialEdition-Dark"
+  },
+  "3_120": {
+   "title": "Crash Landing",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Hoth-Dark/hires/crashlanding.png",
+   "sha256": "5b60ce6e329506104a63bf6a823a49c89a639b904a339c3504c634d4d34e4261",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "Hoth-Dark"
+  },
+  "7_279": {
+   "title": "•Dagobah",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/SpecialEdition-Dark/hires/dagobah.png",
+   "sha256": "b39b0ec9a10861b77c1de896a1369117a5a23b2e8d3d8513f8f047e62367b3f9",
+   "size": [],
+   "folder": "SpecialEdition-Dark"
+  },
+  "2_84": {
+   "title": "•Dannik Jerriko",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Dark/hires/dannikjerriko.png",
+   "sha256": "a0496a9bf5c26c199e82feca1e872eec20efe29058d7677fc0d81d3dfcca9d8e",
+   "size": [
+    557,
+    378
+   ],
+   "folder": "ANewHope-Dark"
+  },
+  "1_282": {
+   "title": "•Dantooine",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/dantooine.png",
+   "sha256": "4c31a4baf66a8d5224434b0d07abafb96336bee775d71d2fb4b3ab5728d925f0",
+   "size": [],
+   "folder": "Premiere-Dark"
+  },
+  "2_85": {
+   "title": "•Danz Borin",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Dark/hires/danzborin.png",
+   "sha256": "8af04911fc404479250cac54f2c57e641bf0c3f016baaa094f8e7ff399e3f671",
+   "size": [
+    557,
+    378
+   ],
+   "folder": "ANewHope-Dark"
+  },
+  "1_212": {
+   "title": "•••Dark Hours",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/darkhours.png",
+   "sha256": "1ef61b980dc13094459698787534759f53592ccddc22bbea7326bf3503b4950e",
+   "size": [
+    559,
+    346
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "1_314": {
+   "title": "Dark Jedi Lightsaber",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/darkjedilightsaber.png",
+   "sha256": "21acfbb6bedb8e48560ef2bec0662e4ef6cdfa0aed352a796444b4d639e757d7",
+   "size": [
+    557,
+    373
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "13_64": {
+   "title": "•Dark Rage",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ReflectionsIII-Dark/hires/darkrage.png",
+   "sha256": "e0e5c3b88974a9b01a169096820d126605e2b959c2ca3016effcca8b9c752661",
+   "size": [
+    549,
+    373
+   ],
+   "folder": "ReflectionsIII-Dark"
+  },
+  "5_135": {
+   "title": "•Dark Strike",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/CloudCity-Dark/hires/darkstrike.png",
+   "sha256": "08315781f189bf03c2e571b4eb734508eedfcadeea51249d06155f69750778d5",
+   "size": [
+    557,
+    371
+   ],
+   "folder": "CloudCity-Dark"
+  },
+  "1_168": {
+   "title": "•Darth Vader",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/darthvader.png",
+   "sha256": "23016b5f5f7418c9a0463c7f0b97b6d122d287bb32a5da3642f24652c390935c",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "3_100": {
+   "title": "•Death Squadron",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Hoth-Dark/hires/deathsquadron.png",
+   "sha256": "e6d9d60589b3e97b736b6b61cc65a339a0b949b654f4b980508e57d4d3c03621",
+   "size": [
+    557,
+    371
+   ],
+   "folder": "Hoth-Dark"
+  },
+  "9_143": {
+   "title": "•Death Star II: Capacitors",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/DeathStarII-Dark/hires/deathstariicapacitors.png",
+   "sha256": "f2cdd4ba69a13dd2d6189625998c9ffaa42c0443a1b9a972b92a31ec55b77543",
+   "size": [],
+   "folder": "DeathStarII-Dark"
+  },
+  "9_144": {
+   "title": "•Death Star II: Coolant Shaft",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/DeathStarII-Dark/hires/deathstariicoolantshaft.png",
+   "sha256": "a83c7b6cc2859e6e10584411623648516603df548c8a6bca68e5168d7169a790",
+   "size": [],
+   "folder": "DeathStarII-Dark"
+  },
+  "2_111": {
+   "title": "Death Star Tractor Beam",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Dark/hires/deathstartractorbeam.png",
+   "sha256": "3b510709163ba7e2534de63ec1d469dad977a152ab31c4807a0dfccf42c23c39",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "ANewHope-Dark"
+  },
+  "101_4": {
+   "title": "•Death Star: Docking Control Room 327",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/PremiereIntroductoryTwoPlayerGame-Dark/hires/deathstardockingcontrolroom327.png",
+   "sha256": "89a86d6d646349a95356f0cfc6ef855910dc3840be97ab9270234f871c7412eb",
+   "size": [
+    834,
+    344
+   ],
+   "folder": "PremiereIntroductoryTwoPlayerGame-Dark"
+  },
+  "4_100": {
+   "title": "•Dengar",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Dagobah-Dark/hires/dengar.png",
+   "sha256": "ac366d175c369bcb3a0e572ca52ddd96ed22f73349f34b0c2f5dcdb22e7ed492",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "Dagobah-Dark"
+  },
+  "110_7": {
+   "title": "•Dengar With Blaster Carbine",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/EnhancedJabbasPalace-Dark/hires/dengarwithblastercarbine.png",
+   "sha256": "b7f2bb707af021de6eb3af3fe5cc8fe645b975f371740bd798dd56744262921a",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "EnhancedJabbasPalace-Dark"
+  },
+  "4_176": {
+   "title": "•Dengar's Blaster Carbine",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Dagobah-Dark/hires/dengarsblastercarbine.png",
+   "sha256": "d09fedf2fd76f0804ca88f7cf454c8dda373e2c71bdaacfa467b2559b170c991",
+   "size": [
+    557,
+    373
+   ],
+   "folder": "Dagobah-Dark"
+  },
+  "6_175": {
+   "title": "•Dengar's Modified Riot Gun",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/JabbasPalace-Dark/hires/dengarsmodifiedriotgun.png",
+   "sha256": "eeeb6f2accb761c6c93b206d56ea8d819d1c5c021bd62569641fd5dc91e21cb0",
+   "size": [
+    557,
+    373
+   ],
+   "folder": "JabbasPalace-Dark"
+  },
+  "14_115": {
+   "title": "•••DFS Squadron Starfighter",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/TheedPalace-Dark/hires/dfssquadronstarfighter.png",
+   "sha256": "73e5c0e86490217890fc33e7cb9519bc5ea67b881bf4014ea756e028ec7fc4fd",
+   "size": [
+    549,
+    346
+   ],
+   "folder": "TheedPalace-Dark"
+  },
+  "1_214": {
+   "title": "Disarmed",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/disarmed.png",
+   "sha256": "d7dc98dae0ed715738dc02e23b1f76bd0d19b9cbb1bd650ee86dd15046dfb894",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "12_131": {
+   "title": "•Do They Have A Code Clearance?",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Coruscant-Dark/hires/dotheyhaveacodeclearance.png",
+   "sha256": "04f1559db9d16a50c1832e4ba1afdfc76f84a98584ecde97368a35936bba6043",
+   "size": [
+    547,
+    373
+   ],
+   "folder": "Coruscant-Dark"
+  },
+  "13_66": {
+   "title": "•Do They Have A Code Clearance?",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ReflectionsIII-Dark/hires/dotheyhaveacodeclearance.png",
+   "sha256": "50e670ac18510a631fa17de286a20bd55c7d43375a2b58da26be7e27be73277b",
+   "size": [
+    547,
+    373
+   ],
+   "folder": "ReflectionsIII-Dark"
+  },
+  "6_176": {
+   "title": "Double Laser Cannon",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/JabbasPalace-Dark/hires/doublelasercannon.png",
+   "sha256": "f295e20666f7cd133160bd7f8a240836865ef54de4a4b39bbc4a96c7c2a6a5f1",
+   "size": [
+    557,
+    373
+   ],
+   "folder": "JabbasPalace-Dark"
+  },
+  "1_172": {
+   "title": "•Dr. Evazan",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/drevazan.png",
+   "sha256": "e0469885be16affaad8cd847006884ec5761b7c943045989458acc487f19bb71",
+   "size": [
+    559,
+    378
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "106_13": {
+   "title": "Dreadnaught-Class Heavy Cruiser",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/OfficialTournamentSealedDeck-Dark/hires/dreadnaughtclassheavycruiser.png",
+   "sha256": "610415b7f9b936f9427d3fb4b9210f19c4a2ca46a30d7fa0207a6e094103cb53",
+   "size": [
+    559,
+    350
+   ],
+   "folder": "OfficialTournamentSealedDeck-Dark"
+  },
+  "1_202": {
+   "title": "Droid Detector",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/droiddetector.png",
+   "sha256": "a0fa7abb7c04789e8bcda2e1ab59eaf67a5560e92d37502c27e9439845912eff",
+   "size": [
+    557,
+    373
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "1_173": {
+   "title": "•DS-61-2",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/ds612.png",
+   "sha256": "45b8a91fffd905e10dfb83a1eca3adcf1e64e0076b72a8c62dc874c35a134f64",
+   "size": [
+    551,
+    362
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "1_174": {
+   "title": "•DS-61-3",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/ds613.png",
+   "sha256": "75c69aeb1c85558d5546d7fc2f2fdfbe86b369275dff9f1b2082d3fde7566c19",
+   "size": [
+    551,
+    362
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "2_88": {
+   "title": "•DS-61-4",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Dark/hires/ds614.png",
+   "sha256": "9757e8b15ca12f1eb130e8928cdb27c614c6eba3ab7557800f89b951054611cc",
+   "size": [
+    551,
+    362
+   ],
+   "folder": "ANewHope-Dark"
+  },
+  "3_159": {
+   "title": "E-web Blaster",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Hoth-Dark/hires/ewebblaster.png",
+   "sha256": "81bf9738e62275b62de8d1f70f7979b824e0b90321c49c20ebe2b9a6f5fc894f",
+   "size": [
+    557,
+    373
+   ],
+   "folder": "Hoth-Dark"
+  },
+  "1_175": {
+   "title": "EG-6 (Eegee-Six)",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/eg6.png",
+   "sha256": "d00decfbc24021380f8f844738fcf13c3e1ee9a49b23858edef1f5ed13db8606",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "1_243": {
+   "title": "Elis Helrot",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/elishelrot.png",
+   "sha256": "e5f6f25660859f3af78dbc8d37a856ffa7424659f3a0bd4b0d681087e3be1ff0",
+   "size": [
+    557,
+    371
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "1_244": {
+   "title": "Emergency Deployment",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/emergencydeployment.png",
+   "sha256": "eb31acb2d67d2d37faf2ea089987bea58eb675b6e936057a722ff452fa13611d",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "5_139": {
+   "title": "•End This Destructive Conflict",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/CloudCity-Dark/hires/endthisdestructiveconflict.png",
+   "sha256": "5149885c86c8ed95838c10aeeda22cee1f58b71929d30abf19320e644a12bc36",
+   "size": [
+    557,
+    371
+   ],
+   "folder": "CloudCity-Dark"
+  },
+  "2_158": {
+   "title": "Enhanced TIE Laser Cannon",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Dark/hires/enhancedtielasercannon.png",
+   "sha256": "1da176427650b6cf876a737e12626268585ba7815bb02d74d7df2849ecb4a95c",
+   "size": [
+    557,
+    373
+   ],
+   "folder": "ANewHope-Dark"
+  },
+  "1_245": {
+   "title": "Evacuate?",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/evacuate.png",
+   "sha256": "500a154dea603859df12bec783a9184bc4416f4e15291e6efcd68f2cb1619ca8",
+   "size": [
+    557,
+    371
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "2_131": {
+   "title": "Evader",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Dark/hires/evader.png",
+   "sha256": "32940f089616a73772968ed0b414cda0155041d1eecfe0528662e496d7b18282",
+   "size": [
+    557,
+    371
+   ],
+   "folder": "ANewHope-Dark"
+  },
+  "4_161": {
+   "title": "•Executor: Holotheatre",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Dagobah-Dark/hires/executorholotheatre.png",
+   "sha256": "c451c07ad30a8d1b4a60534e2669d8c16a679c271b61aa93d3fbeb26b6c50e8a",
+   "size": [
+    834,
+    344
+   ],
+   "folder": "Dagobah-Dark"
+  },
+  "3_124": {
+   "title": "Exposure",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Hoth-Dark/hires/exposure.png",
+   "sha256": "a4079095e580197966974c901d1aca1e3d34309ce1437eb67cb7228443ab6d61",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "Hoth-Dark"
+  },
+  "1_216": {
+   "title": "Fear Will Keep Them In Line",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/fearwillkeeptheminline.png",
+   "sha256": "20dd591e9df9ed7147edec47d8c9f128eaff17d2037c787c35f1155376db9b18",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "1_176": {
+   "title": "•Feltipern Trevagg",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/feltiperntrevagg.png",
+   "sha256": "c56175ce548f07e1af60171a5997e468aa8aaf27ba608de88e3a42eb96131241",
+   "size": [
+    557,
+    378
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "4_121": {
+   "title": "Field Promotion",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Dagobah-Dark/hires/fieldpromotion.png",
+   "sha256": "8b5a1207cf12ae63944e8e277d4ed1bde5a2bcdc9202676abb3e42cbe51d9aca",
+   "size": [
+    557,
+    371
+   ],
+   "folder": "Dagobah-Dark"
+  },
+  "7_216": {
+   "title": "••Floating Refinery",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/SpecialEdition-Dark/hires/floatingrefinery.png",
+   "sha256": "f6ce7a19ade5a74717aae5344212c2d0d17c3955b5a1dd4cc78de26d9ab9dfa6",
+   "size": [
+    557,
+    373
+   ],
+   "folder": "SpecialEdition-Dark"
+  },
+  "5_142": {
+   "title": "•Force Field",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/CloudCity-Dark/hires/forcefield.png",
+   "sha256": "f038c0faaf0a79cd0deceee9cc834fcafde269c37eed90009a8c5821e124a66a",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "CloudCity-Dark"
+  },
+  "6_103": {
+   "title": "•Fozec",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/JabbasPalace-Dark/hires/fozec.png",
+   "sha256": "8e0994c74a8b2b90c7532ca2d82452a6475ecb4a7301578dafb14e5261f302c9",
+   "size": [
+    557,
+    378
+   ],
+   "folder": "JabbasPalace-Dark"
+  },
+  "3_102": {
+   "title": "Frozen Dinner",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Hoth-Dark/hires/frozendinner.png",
+   "sha256": "477eb30f6d92f02d82f7c1cc902d352990919ce7ebcaecc7895b31460fcac6e0",
+   "size": [
+    557,
+    371
+   ],
+   "folder": "Hoth-Dark"
+  },
+  "4_142": {
+   "title": "•Frustration",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Dagobah-Dark/hires/frustration.png",
+   "sha256": "bf9f9141ad4924aae9f98596b163a39f53f415279dcba5276ad688e46baab413",
+   "size": [
+    557,
+    371
+   ],
+   "folder": "Dagobah-Dark"
+  },
+  "1_203": {
+   "title": "Fusion Generator Supply Tanks",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/fusiongeneratorsupplytanks.png",
+   "sha256": "61ef2044b63eec661a7b688a07b43c31e86314aeac961b593526f457f7f69905",
+   "size": [
+    557,
+    373
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "3_86": {
+   "title": "FX-10 (Effex-ten)",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Hoth-Dark/hires/fx10effexten.png",
+   "sha256": "4429679eeeea3d74b126989967dc194d374f759140c799bc1bc64f37718a43b1",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "Hoth-Dark"
+  },
+  "1_315": {
+   "title": "Gaderffii Stick",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/gaderffiistick.png",
+   "sha256": "92b0d8044c2860e64e0da57e92d8e32ee6ed203a9dc04df297b4613651995d09",
+   "size": [
+    557,
+    373
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "6_104": {
+   "title": "•Gailid",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/JabbasPalace-Dark/hires/gailid.png",
+   "sha256": "12053bc9b5ed0b1576f198d6b9d25f41a6af15adee08caed2796bb70050fbde7",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "JabbasPalace-Dark"
+  },
+  "6_177": {
+   "title": "Gamorrean Ax",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/JabbasPalace-Dark/hires/gamorreanax.png",
+   "sha256": "148f73c6c1bb20f05dce3885df127c645c939b61191b6215eb3e8b63f47a9c0d",
+   "size": [
+    557,
+    373
+   ],
+   "folder": "JabbasPalace-Dark"
+  },
+  "3_87": {
+   "title": "•General Veers",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Hoth-Dark/hires/generalveers.png",
+   "sha256": "86a55878edbd75922149f08438e4a521a168f1742746e17262c6543384dbf0cb",
+   "size": [
+    551,
+    362
+   ],
+   "folder": "Hoth-Dark"
+  },
+  "2_132": {
+   "title": "Ghhhk",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Dark/hires/ghhhk.png",
+   "sha256": "9dc25157cc469388318d834c495629413f24e63aaf1aa29c6ae408f47cf184ef",
+   "size": [
+    557,
+    371
+   ],
+   "folder": "ANewHope-Dark"
+  },
+  "10_39": {
+   "title": "Ghhhk & Those Rebels Won't Escape Us",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ReflectionsII-Dark/hires/ghhhk&thoserebelswontescapeus.png",
+   "sha256": "792a08464d5c59029c583057463dd3f72e0a568cbe1851a385eef1bc3f991c39",
+   "size": [
+    559,
+    353
+   ],
+   "folder": "ReflectionsII-Dark"
+  },
+  "1_179": {
+   "title": "•Grand Moff Tarkin",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/grandmofftarkin.png",
+   "sha256": "daa694bfac2319b4f58b7eb9b9e13aa7f83d0795fc78662d90e15386f9ccd82b",
+   "size": [
+    551,
+    362
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "1_247": {
+   "title": "Gravel Storm",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/gravelstorm.png",
+   "sha256": "9622ea79863644f0c7709503c637f820194867e3efa7cb5e25fc38ec8e129a44",
+   "size": [
+    557,
+    371
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "102_8": {
+   "title": "•Gravity Shadow",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/JediPack-Dark/hires/gravityshadow.png",
+   "sha256": "fdf4b2a85394c5795bee4ec1f50d5424dab9598af5352177c276b84343667ff2",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "JediPack-Dark"
+  },
+  "1_316": {
+   "title": "Han Seeker",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/hanseeker.png",
+   "sha256": "74c969ac4f00b72faee21aa97e8159c508cebdc3df1a775da7735942588c7441",
+   "size": [
+    557,
+    373
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "4_123": {
+   "title": "•He Is Not Ready",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Dagobah-Dark/hires/heisnotready.png",
+   "sha256": "b0cf5597b0e1217cfb54296a0fd448c3bd9aae8a0489b875d5f89693d59880ff",
+   "size": [
+    557,
+    371
+   ],
+   "folder": "Dagobah-Dark"
+  },
+  "3_103": {
+   "title": "•High Anxiety",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Hoth-Dark/hires/highanxiety.png",
+   "sha256": "05bedf6e1dba21a180c42204627707a97396f81f0a7229fbf0e432bd4bb65cbe",
+   "size": [
+    557,
+    371
+   ],
+   "folder": "Hoth-Dark"
+  },
+  "4_143": {
+   "title": "••HoloNet Transmission",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Dagobah-Dark/hires/holonettransmission.png",
+   "sha256": "79bfbbc89a792189dff344972aba93b86965e6fe69d5f875fc8c457826872658",
+   "size": [
+    557,
+    371
+   ],
+   "folder": "Dagobah-Dark"
+  },
+  "5_145": {
+   "title": "Human Shield",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/CloudCity-Dark/hires/humanshield.png",
+   "sha256": "f2b403fdfc0aeeaa13702f2df97824fe9a90a365a890528ce082a867904243d3",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "CloudCity-Dark"
+  },
+  "6_144": {
+   "title": "•Hutt Bounty",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/JabbasPalace-Dark/hires/huttbounty.png",
+   "sha256": "107b1fb22bef1af595fb14f5fd640bbc69165222dfd36a259744ba18eae52cb3",
+   "size": [
+    557,
+    371
+   ],
+   "folder": "JabbasPalace-Dark"
+  },
+  "2_112": {
+   "title": "Hypo",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Dark/hires/hypo.png",
+   "sha256": "731954cedab96b6728c7ef4166871218b4bb3f321e59b4ab48fe5cea203e496f",
+   "size": [
+    559,
+    376
+   ],
+   "folder": "ANewHope-Dark"
+  },
+  "1_217": {
+   "title": "I Find Your Lack Of Faith Disturbing",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/ifindyourlackoffaithdisturbing.png",
+   "sha256": "bde0a3c378e89ee4f13082dde8dd4ff25f646c93e86bda3bb39a00d6d1d90d10",
+   "size": [
+    557,
+    371
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "5_119": {
+   "title": "•I Had No Choice",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/CloudCity-Dark/hires/ihadnochoice.png",
+   "sha256": "d71bf6a5afe5e1e59a03aedd3e0c29f959d287f80304e9745cda33e4552544b8",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "CloudCity-Dark"
+  },
+  "11_71": {
+   "title": "•I Will Find Them Quickly, Master",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Tatooine-Dark/hires/iwillfindthemquicklymaster.png",
+   "sha256": "5fc0e03d1aafac78be2cdff481ff8186e661a248c3fafcb18f66b4ea7d04203b",
+   "size": [
+    549,
+    373
+   ],
+   "folder": "Tatooine-Dark"
+  },
+  "3_127": {
+   "title": "•I'd Just As Soon Kiss A Wookiee",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Hoth-Dark/hires/idjustassoonkissawookiee.png",
+   "sha256": "61c5ed1b95a39e16337361a18825cf251737b1f5a77b1d16d1c906edbf58f0fd",
+   "size": [
+    557,
+    371
+   ],
+   "folder": "Hoth-Dark"
+  },
+  "4_169": {
+   "title": "•IG-2000",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Dagobah-Dark/hires/ig2000.png",
+   "sha256": "5bf597a6a3449e32fa0c870d69d14e45b52b06605cbd5dead4a32de04209909c",
+   "size": [
+    559,
+    350
+   ],
+   "folder": "Dagobah-Dark"
+  },
+  "4_101": {
+   "title": "•IG-88",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Dagobah-Dark/hires/ig88.png",
+   "sha256": "57fb43d1e70355723f456ff484591c1c1b6c2d354a4c12107fc420ec5e27453e",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "Dagobah-Dark"
+  },
+  "4_178": {
+   "title": "•IG-88's Pulse Cannon",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Dagobah-Dark/hires/ig88spulsecannon.png",
+   "sha256": "da6724d5b40d90ae3d343b2344740747a4e69da819d101b2869eb703097b6372",
+   "size": [
+    557,
+    373
+   ],
+   "folder": "Dagobah-Dark"
+  },
+  "2_133": {
+   "title": "•I'm On The Leader",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Dark/hires/imontheleader.png",
+   "sha256": "b91b00334272c7c9457d2211a13af3cf2d23cedb298a5bf77ce9a078a0ab04df",
+   "size": [
+    557,
+    371
+   ],
+   "folder": "ANewHope-Dark"
+  },
+  "1_317": {
+   "title": "Imperial Blaster",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/imperialblaster.png",
+   "sha256": "e9bd595b03f66e9c8b962d7231d8c07f02d67266d13c1c7ed859ed8434612d15",
+   "size": [
+    557,
+    373
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "5_120": {
+   "title": "Imperial Decree",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/CloudCity-Dark/hires/imperialdecree.png",
+   "sha256": "13a26493d29cb1c25d9dbdd9ce3b710c259230f507a50346325600f2dd804afb",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "CloudCity-Dark"
+  },
+  "3_88": {
+   "title": "Imperial Gunner",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Hoth-Dark/hires/imperialgunner.png",
+   "sha256": "7623fba762c280753fe186808b20d5545f3738956d551269ca6adf7f248e0f9b",
+   "size": [
+    551,
+    362
+   ],
+   "folder": "Hoth-Dark"
+  },
+  "4_102": {
+   "title": "•••Imperial Helmsman",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Dagobah-Dark/hires/imperialhelmsman.png",
+   "sha256": "589e1e605ac4d18bddae999c68cab11633b6b9420bbf01ee993c87f1f86701f2",
+   "size": [
+    551,
+    362
+   ],
+   "folder": "Dagobah-Dark"
+  },
+  "1_180": {
+   "title": "Imperial Pilot",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/imperialpilot.png",
+   "sha256": "7c451aa2bcc156117f023140007ddd4fea21b4058f9ae5a00b7ae9b354ecb42d",
+   "size": [
+    551,
+    362
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "1_251": {
+   "title": "Imperial Reinforcements",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/imperialreinforcements.png",
+   "sha256": "ad7406576159570c1ddd306a4448f11f565dbd5e026e7f33fd89079a10ab6bd1",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "2_92": {
+   "title": "Imperial Squad Leader",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Dark/hires/imperialsquadleader.png",
+   "sha256": "0d3d12fb4ed46e73108051f687bf91be84944fa65cf709694767ba1e5fd216a5",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "ANewHope-Dark"
+  },
+  "1_181": {
+   "title": "Imperial Trooper Guard",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/imperialtrooperguard.png",
+   "sha256": "bdd7b4f63ad25b16173be0f098da1a289dbd453a85b025d8dfcac291f6aeddef",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "5_98": {
+   "title": "•Imperial Trooper Guard Dainsom",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/CloudCity-Dark/hires/imperialtrooperguarddainsom.png",
+   "sha256": "485eef84b08111eeed56171ac80d36f5352a6b950e9f94e9f3bfd6290d37a005",
+   "size": [
+    551,
+    362
+   ],
+   "folder": "CloudCity-Dark"
+  },
+  "7_254": {
+   "title": "•In Range",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/SpecialEdition-Dark/hires/inrange.png",
+   "sha256": "a9b283b09bc8e16289d085166aba1e5ac04e81ec51fd77709f23111785428342",
+   "size": [
+    557,
+    371
+   ],
+   "folder": "SpecialEdition-Dark"
+  },
+  "3_160": {
+   "title": "Infantry Mine",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Hoth-Dark/hires/infantrymine.png",
+   "sha256": "a6f114bb6a5737db8d5ef67ab01c8d0fe2f766c5be30dcc11ef14bf8318b4a73",
+   "size": [
+    557,
+    373
+   ],
+   "folder": "Hoth-Dark"
+  },
+  "2_134": {
+   "title": "Informant",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Dark/hires/informant.png",
+   "sha256": "ca055a2107602d08a85ba1233f053349fe2b6f19d41a575ecfb3f387ac971436",
+   "size": [
+    557,
+    371
+   ],
+   "folder": "ANewHope-Dark"
+  },
+  "1_318": {
+   "title": "Ion Cannon",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/ioncannon.png",
+   "sha256": "e32d2eae3a780909975e6668f354b75ebf910e6c8ca5b624ac67269073833a4b",
+   "size": [
+    557,
+    373
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "2_93": {
+   "title": "•IT-O (Eyetee-Oh)",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Dark/hires/ito.png",
+   "sha256": "d31657ee6c8b68128a483167cb9e5ef90e5489aed13b161b1072d062e939c697",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "ANewHope-Dark"
+  },
+  "1_253": {
+   "title": "I've Got A Problem Here",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/ivegotaproblemhere.png",
+   "sha256": "ddadf3eadccdace8ff4daabe3bbf8f451ca2c95354f37301f81aa0bc52c3607e",
+   "size": [
+    557,
+    371
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "1_218": {
+   "title": "I've Lost Artoo!",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/ivelostartoo.png",
+   "sha256": "a63dce1e8b8bdc4ebdde2ca50a524adc309270b4dd44b6f909d6825012e18d01",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "6_109": {
+   "title": "•Jabba The Hutt",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/JabbasPalace-Dark/hires/jabbathehutt.png",
+   "sha256": "6390234e63ec02e24d3f493f3aebdbfb72b176d3cb40715f1dea87de1884c5d8",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "JabbasPalace-Dark"
+  },
+  "6_172": {
+   "title": "•Jabba's Sail Barge",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/JabbasPalace-Dark/hires/jabbassailbarge.png",
+   "sha256": "20ed5de1539a2d2a4bfa5683d3582b66d8cadac5cef830a5b7b358568bc96f33",
+   "size": [
+    559,
+    350
+   ],
+   "folder": "JabbasPalace-Dark"
+  },
+  "6_167": {
+   "title": "•Jabba's Sail Barge: Passenger Deck",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/JabbasPalace-Dark/hires/jabbassailbargepassengerdeck.png",
+   "sha256": "42bce832c2f8567fd31ced2e581e7be87334ad4840248766fc8a51f2b9533ea3",
+   "size": [
+    834,
+    344
+   ],
+   "folder": "JabbasPalace-Dark"
+  },
+  "2_159": {
+   "title": "Jawa Blaster",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Dark/hires/jawablaster.png",
+   "sha256": "632b37142d755ba4352e26f475d3396a66b8b6cf87887b13bb0394ed777eb53c",
+   "size": [
+    557,
+    373
+   ],
+   "folder": "ANewHope-Dark"
+  },
+  "1_288": {
+   "title": "•Kessel",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/kessel.png",
+   "sha256": "d494c394bc6d5ab696e8bf9146d6b7194dd6d5d5e59ee7726148ed99160708db",
+   "size": [],
+   "folder": "Premiere-Dark"
+  },
+  "1_221": {
+   "title": "Ket Maliss",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/ketmaliss.png",
+   "sha256": "3d60ed5ecd5f5b37f0c67f3469aaf1f36afcda88361d3870dbc84fe27bbcad2c",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "1_254": {
+   "title": "Kintan Strider",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/kintanstrider.png",
+   "sha256": "b618e85e45575e27430e56bf759ac3d9073c86e91245ad2e2e7143ba113fda67",
+   "size": [
+    557,
+    371
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "6_111": {
+   "title": "•Kithaba",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/JabbasPalace-Dark/hires/kithaba.png",
+   "sha256": "1c9b453b0c3d7e50c7baa73a6ed0899bb93db2004a69b0fd2b65adccdc24ebc7",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "JabbasPalace-Dark"
+  },
+  "4_125": {
+   "title": "•Knowledge And Defense",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Dagobah-Dark/hires/knowledgeanddefense.png",
+   "sha256": "8fd2b017b4c81a214f887d440669c8bc9fa3229b017bd8d6a4991e8bfcf538cd",
+   "size": [
+    557,
+    371
+   ],
+   "folder": "Dagobah-Dark"
+  },
+  "5_99": {
+   "title": "•Lando Calrissian",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/CloudCity-Dark/hires/landocalrissian.png",
+   "sha256": "723fbaeb90a9efbae7e2b4256fbb3a7310e4ae09c94488d4ad5b74a68e7cd685",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "CloudCity-Dark"
+  },
+  "2_113": {
+   "title": "••Laser Gate",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Dark/hires/lasergate.png",
+   "sha256": "30bc89b6c5b8433fd00153b84edcf5fc8d03447b02f73f907c805cb0dd288c03",
+   "size": [
+    557,
+    373
+   ],
+   "folder": "ANewHope-Dark"
+  },
+  "1_319": {
+   "title": "Laser Projector",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/laserprojector.png",
+   "sha256": "d29f0d1cd6b3f29732460177feff1f021629ddea6094ac04eef1f920ab51ee1c",
+   "size": [
+    557,
+    373
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "2_160": {
+   "title": "Leia Seeker",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Dark/hires/leiaseeker.png",
+   "sha256": "c82457050ee2babeb619e1e53326264c62e47c870f02b1462757636676d439fc",
+   "size": [
+    556,
+    369
+   ],
+   "folder": "ANewHope-Dark"
+  },
+  "3_89": {
+   "title": "•Lieutenant Cabbel",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Hoth-Dark/hires/lieutenantcabbel.png",
+   "sha256": "ce1a8944f43cb6983248e6ffeaf80aeb64be2a676bf9e97417612b6b3b89d98b",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "Hoth-Dark"
+  },
+  "5_101": {
+   "title": "•Lieutenant Sheckil",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/CloudCity-Dark/hires/lieutenantsheckil.png",
+   "sha256": "d88f4c2e39ef161fc17bdc0adc360f458a1f9814489749a92ec921c9f247499a",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "CloudCity-Dark"
+  },
+  "1_185": {
+   "title": "•Lieutenant Tanbris",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/lieutenanttanbris.png",
+   "sha256": "ba92ebd44caecebd4face2e8f571aee65a5eb671dc9e476fa23e28769ab68ad6",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "1_320": {
+   "title": "Light Repeating Blaster Rifle",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/lightrepeatingblasterrifle.png",
+   "sha256": "46c6baa78a6e5bd01c3693c9601676d9b86b78d10ba5755e1e1b020b8b1eefe1",
+   "size": [
+    557,
+    373
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "1_255": {
+   "title": "•Limited Resources",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/limitedresources.png",
+   "sha256": "901b4248e685b6941ff1a25bd0d98ef63e9e24300225ed4d94d907e5001385db",
+   "size": [
+    557,
+    371
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "1_186": {
+   "title": "LIN-V8M (Elleyein-Veeateemm)",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/linv8m.png",
+   "sha256": "4ca95a3aded6fade06c8446ba716859387a89b2dbcd696d0b3b44688a439bc68",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "2_94": {
+   "title": "•Lirin Car'n",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Dark/hires/lirincarn.png",
+   "sha256": "939053fc348f2b6b81ca80784027afbe5a5f3fb808bfbf06523709b231b61010",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "ANewHope-Dark"
+  },
+  "1_256": {
+   "title": "Local Trouble",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/localtrouble.png",
+   "sha256": "6de92969b603fec86c7eb58abacac7104e89be5cf35aea7ac9b9be3398ffc1c0",
+   "size": [
+    557,
+    371
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "4_126": {
+   "title": "•Location, Location, Location",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Dagobah-Dark/hires/locationlocationlocation.png",
+   "sha256": "8f951d5aa83beaa89525611ebd9833e4043d7d36c38031b52446e3798bfae359",
+   "size": [
+    557,
+    371
+   ],
+   "folder": "Dagobah-Dark"
+  },
+  "1_257": {
+   "title": "•Lone Pilot",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/lonepilot.png",
+   "sha256": "75281e8df8dc655a12cb7607015dd330885f337243ba02450c753c7fdec911f2",
+   "size": [
+    557,
+    371
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "1_258": {
+   "title": "•Lone Warrior",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/lonewarrior.png",
+   "sha256": "017ca6fd12db8dac627cb810a098cc7f80a3397101c455b600cf13525556add5",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "13_74": {
+   "title": "•Lord Maul",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ReflectionsIII-Dark/hires/lordmaul.png",
+   "sha256": "d416e581813a54b4021632409e2277e4566aba4f76bb6f1d2c9b46fd9981a2ba",
+   "size": [
+    549,
+    373
+   ],
+   "folder": "ReflectionsIII-Dark"
+  },
+  "4_127": {
+   "title": "Lost In Space",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Dagobah-Dark/hires/lostinspace.png",
+   "sha256": "e0cc1a221053af20cd7331cbcce316e752887560208a0402df8ebb55c72c0760",
+   "size": [
+    559,
+    346
+   ],
+   "folder": "Dagobah-Dark"
+  },
+  "2_95": {
+   "title": "•Lt. Pol Treidum",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Dark/hires/ltpoltreidum.png",
+   "sha256": "a05fea5275e4ce26dc3986c1ce1ef02d346b18f037a51efe6304586e469cbc45",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "ANewHope-Dark"
+  },
+  "1_321": {
+   "title": "Luke Seeker",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/lukeseeker.png",
+   "sha256": "ca6d6f3b6b428cb9d08d76fa967da94c648ae97827df6bd5b209f8314dd07480",
+   "size": [
+    557,
+    373
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "2_114": {
+   "title": "Magnetic Suction Tube",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Dark/hires/magneticsuctiontube.png",
+   "sha256": "1c12d63f410ef3de56d9fab68a91ea2702a8728ec102ccf060ed89c980778ac3",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "ANewHope-Dark"
+  },
+  "1_187": {
+   "title": "•M'iiyoom Onith",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/miiyoomonith.png",
+   "sha256": "7a457c7109974e654976053cabddcdb7973b717aa8229fd204d934b9dee6022f",
+   "size": [
+    557,
+    378
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "12_136": {
+   "title": "•Mind Tricks Don't Work On Me",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Coruscant-Dark/hires/mindtricksdontworkonme.png",
+   "sha256": "93ba7c8fa595b4f469c77e6cebd178c4340d3540081763e83c564041e031a54f",
+   "size": [
+    549,
+    373
+   ],
+   "folder": "Coruscant-Dark"
+  },
+  "2_157": {
+   "title": "Mobquet A-1 Deluxe Floater",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Dark/hires/mobqueta1deluxefloater.png",
+   "sha256": "7bf0e9adf6f3007431490ecd84ae4fbf8a8dc4b119a99d07b7fa5c222c9d286b",
+   "size": [
+    559,
+    350
+   ],
+   "folder": "ANewHope-Dark"
+  },
+  "1_260": {
+   "title": "•Moment Of Triumph",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/momentoftriumph.png",
+   "sha256": "4ca1873c2d4b9bccf542e938f5d19057207142fc78fabd7388fcd54b15f782db",
+   "size": [
+    557,
+    371
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "2_135": {
+   "title": "Monnok",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Dark/hires/monnok.png",
+   "sha256": "2644c7f87c33c49bdf266286c384a209b153e28e620ee86161ea76bb6c564ad8",
+   "size": [
+    557,
+    371
+   ],
+   "folder": "ANewHope-Dark"
+  },
+  "6_178": {
+   "title": "Mos Eisley Blaster",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/JabbasPalace-Dark/hires/moseisleyblaster.png",
+   "sha256": "5bdd4372516b85292a810ed91eafba8dddfc0ce6305aa91db0fe7ac7b697e8e8",
+   "size": [
+    557,
+    373
+   ],
+   "folder": "JabbasPalace-Dark"
+  },
+  "2_97": {
+   "title": "•Mosep",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Dark/hires/mosep.png",
+   "sha256": "634b3444e8e3033aabc1fa1585a6244ea8474c104b26549293829ed3bec2a178",
+   "size": [
+    557,
+    378
+   ],
+   "folder": "ANewHope-Dark"
+  },
+  "3_108": {
+   "title": "•Mournful Roar",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Hoth-Dark/hires/mournfulroar.png",
+   "sha256": "40e6b3c88db7580c411b8a43332bb097fc5fff78b0ee45162918043fe20d286f",
+   "size": [
+    557,
+    371
+   ],
+   "folder": "Hoth-Dark"
+  },
+  "1_188": {
+   "title": "MSE-6 'Mouse' Droid",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/mse6mousedroid.png",
+   "sha256": "a4470e5b361df51c0a7a0ccc65bd4fc52dee27286faacb4cbcb6c6052816047d",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "112_15": {
+   "title": "My Kind Of Scum / Fearless And Inventive",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/JabbasPalaceSealedDeck-Dark/hires/mykindofscum.png",
+   "sha256": "249cb8e9c0fdff8d65a814148883d14f0ab1373337b606b4269fdcc96fe1ef48",
+   "size": [
+    555,
+    431
+   ],
+   "folder": "JabbasPalaceSealedDeck-Dark"
+  },
+  "4_110": {
+   "title": "Mynock",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Dagobah-Dark/hires/mynock.png",
+   "sha256": "bd4e050a44aac795f92dfac2958931a004af226d6617cc76ae9e1a7d7b309247",
+   "size": [
+    559,
+    337
+   ],
+   "folder": "Dagobah-Dark"
+  },
+  "12_170": {
+   "title": "•Naboo: Battle Plains",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Coruscant-Dark/hires/naboobattleplains.png",
+   "sha256": "94e32930db4d36afc39fb7e20852c46bb6c8f4d74eb05043ecbebd899c308e9f",
+   "size": [
+    834,
+    344
+   ],
+   "folder": "Coruscant-Dark"
+  },
+  "13_77": {
+   "title": "•Naboo: Theed Palace Generator Core",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ReflectionsIII-Dark/hires/nabootheedpalacegeneratorcore.png",
+   "sha256": "bcf149bc12001eca190a6c1ea8db71787d1df08dc9467f722f2a2db25db813a8",
+   "size": [
+    834,
+    344
+   ],
+   "folder": "ReflectionsIII-Dark"
+  },
+  "1_261": {
+   "title": "Nevar Yalnal",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/nevaryalnal.png",
+   "sha256": "b0640f400abcc18b0292656eb27ffecca5241e5b3dccbeb58ee762a3125e2eb2",
+   "size": [
+    557,
+    371
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "2_136": {
+   "title": "Ng'ok",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Dark/hires/ngok.png",
+   "sha256": "799f159a3dbde6d3fb2b1edc2c4c54f97a2cf03553dad9d333ed63172034b21a",
+   "size": [
+    557,
+    371
+   ],
+   "folder": "ANewHope-Dark"
+  },
+  "1_204": {
+   "title": "Observation Holocam",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/observationholocam.png",
+   "sha256": "a883f06374a5138c7d23e36011d638d299a96faa36b1f6d0e7620fc6510c33db",
+   "size": [
+    557,
+    373
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "106_15": {
+   "title": "•••Obsidian Squadron TIE",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/OfficialTournamentSealedDeck-Dark/hires/obsidiansquadrontie.png",
+   "sha256": "18a80145faa5d3d8550a543af39e5052364a94588aa78a73b8d2b5518392f8d2",
+   "size": [
+    559,
+    350
+   ],
+   "folder": "OfficialTournamentSealedDeck-Dark"
+  },
+  "2_98": {
+   "title": "•Officer Evax",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Dark/hires/officerevax.png",
+   "sha256": "15588e0bcb35dd400e0520629e88b914e4785d8728a6d54ac474b7a77a3ec99a",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "ANewHope-Dark"
+  },
+  "3_130": {
+   "title": "Oh, Switch Off",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Hoth-Dark/hires/ohswitchoff.png",
+   "sha256": "6fadfafce45b4591c43743c16b7789272b1a0d54482999dc1231da6038a8ad63",
+   "size": [
+    557,
+    371
+   ],
+   "folder": "Hoth-Dark"
+  },
+  "8_150": {
+   "title": "•Outflank",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Endor-Dark/hires/outflank.png",
+   "sha256": "7aa0867730cd4bf6d7b5225783fcee683504cf084a67b65316a77f43e8975bda",
+   "size": [
+    557,
+    371
+   ],
+   "folder": "Endor-Dark"
+  },
+  "1_190": {
+   "title": "•Ponda Baba",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/pondababa.png",
+   "sha256": "27608f00c2944cf46b61159fef7e92f0e5d58065371c5eec0473042d3d2dbdbd",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "1_265": {
+   "title": "Precise Attack",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Premiere-Dark/hires/preciseattack.png",
+   "sha256": "7fa78731feb2b8115d588b890368a9a7e5aefe0180e6904abba75a41f4689bec",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "Premiere-Dark"
+  },
+  "7_236": {
+   "title": "•Pride Of The Empire",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/SpecialEdition-Dark/hires/prideoftheempire.png",
+   "sha256": "71e964088c9325d2f76a320c6af15aaba82b57e9eafa220d8a566198c69222bb",
+   "size": [
+    557,
+    371
+   ],
+   "folder": "SpecialEdition-Dark"
+  },
+  "3_97": {
+   "title": "Probe Antennae",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Hoth-Dark/hires/probeantennae.png",
+   "sha256": "b41838e3bc8521ef36db4e27cf3fe98fbf3e877376186dad138a1ace23c1e8ca",
+   "size": [
+    557,
+    373
+   ],
+   "folder": "Hoth-Dark"
+  },
+  "3_90": {
+   "title": "Probe Droid",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Hoth-Dark/hires/probedroid.png",
+   "sha256": "fb90cea93cfbf3123495dab87aeaa08a56acf76a42e6ce194bc74ee02497b30b",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "Hoth-Dark"
+  },
+  "3_161": {
+   "title": "Probe Droid Laser",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Hoth-Dark/hires/probedroidlaser.png",
+   "sha256": "3701e90b4a0a191485f386d016f840d6dcd1a1ac4598156d42706e4a879f169d",
+   "size": [
+    557,
+    373
+   ],
+   "folder": "Hoth-Dark"
+  },
+  "2_124": {
+   "title": "•Program Trap",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Dark/hires/programtrap.png",
+   "sha256": "d5445491432adbf91e9c2510e7fc570ebda3f7c23a8b0ca69ac80491e3e8f074",
+   "size": [
+    557,
+    371
+   ],
+   "folder": "ANewHope-Dark"
+  },
+  "5_149": {
+   "title": "•Projective Telepathy",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/CloudCity-Dark/hires/projectivetelepathy.png",
+   "sha256": "297c06ad45627d821c46e85afae9bf2fba64515c693dff0e19f596ed7f67d65e",
+   "size": [
+    556,
+    371
+   ],
+   "folder": "CloudCity-Dark"
+  },
+  "4_171": {
+   "title": "•Punishing One",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Dagobah-Dark/hires/punishingone.png",
+   "sha256": "813b1907a44d9555c86286ce6a8a0944ec530580ca98f2bd73dffca434462ff5",
+   "size": [
+    559,
+    350
+   ],
+   "folder": "Dagobah-Dark"
+  },
+  "4_146": {
+   "title": "•Res Luk Ra'auf",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/Dagobah-Dark/hires/reslukraauf.png",
+   "sha256": "b438db86cdf4a9e7c4db803109d2920089b95b08bf63613bd53f6653b56a47ce",
+   "size": [
+    557,
+    371
+   ],
+   "folder": "Dagobah-Dark"
+  },
+  "111_6": {
+   "title": "Set Your Course For Alderaan / The Ultimate Power In The Universe",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ThirdAnthology-Dark/hires/setyourcourseforalderaan.png",
+   "sha256": "4a88542b71b8c32fe0afd57da534a4ae04b347098873512735cd04324420ba3e",
+   "size": [
+    555,
+    431
+   ],
+   "folder": "ThirdAnthology-Dark"
+  },
+  "7_241": {
+   "title": "•Sienar Fleet Systems",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/SpecialEdition-Dark/hires/sienarfleetsystems.png",
+   "sha256": "07098baf8f4f152943c501dbfd3b0d811028d575ce5072c355d8f6f35a822b6c",
+   "size": [
+    557,
+    371
+   ],
+   "folder": "SpecialEdition-Dark"
+  },
+  "2_127": {
+   "title": "Tentacle",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Dark/hires/tentacle.png",
+   "sha256": "f8556811fc121283527aae020e5f8bc702c7e3f05ffdd12363cf606339df6ceb",
+   "size": [
+    557,
+    371
+   ],
+   "folder": "ANewHope-Dark"
+  },
+  "2_107": {
+   "title": "•U-3PO (Yoo-Threepio)",
+   "source": "https://raw.githubusercontent.com/swccgpc/holotable/master/Images-HT/starwars/ANewHope-Dark/hires/u3po.png",
+   "sha256": "83a3b3c6269180ca8b4f7e7a36d4177b9b6e44c01df052c8211d0f7bf0b6b422",
+   "size": [
+    559,
+    377
+   ],
+   "folder": "ANewHope-Dark"
+  }
+ }
+}
